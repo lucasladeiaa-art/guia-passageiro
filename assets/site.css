@@ -244,3 +244,5 @@ body .gp-bridge a { display: inline; padding: 0; color: #fff; font-weight: 600; 
 @media (min-width: 900px) { .gp-cover-fx { inset: 2rem var(--pad) 0; border-radius: 20px; overflow: hidden; } .gp-cover-fx.gp-storm-fog { top: auto; } }
 @media (prefers-reduced-motion: reduce) { .gp-storm-fog { animation: none; transition: none; } .gp-storm-flash { display: none; } }
 .gp-storm-fog { -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 35%, #000 62%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0%, #000 35%, #000 62%, transparent 100%); height: 60%; bottom: 0; }
+.gp-next li strong a { color: inherit; text-decoration: none; }
+.gp-next li strong a:hover { color: var(--brass); }

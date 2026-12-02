@@ -1,5 +1,55 @@
 [
  {
+  "title": "A viagem internacional foi comprometida. Quais despesas documentar e quem responde?",
+  "slug": "viagem-internacional-comprometida-despesas-e-responsabilidade",
+  "area": "patrimonio",
+  "date": "2026-12-02",
+  "summary": "Uma falha no transporte pode gerar hospedagem perdida, remarcações e compromissos desfeitos. O que reunir e quais regras examinar, do CDC à Convenção de Montreal.",
+  "cover": "img/viagem-internacional-comprometida-despesas-e-responsabilidade.webp",
+  "coverAlt": "Passaporte, cartão de embarque dobrado e comprovantes de despesa sobre uma mesa à noite, com a pista do aeroporto desfocada atrás da janela",
+  "reading": 2
+ },
+ {
+  "title": "Paguei por um equipamento profissional e ele não foi entregue. O que fazer?",
+  "slug": "equipamento-profissional-pago-e-nao-entregue-o-que-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-02",
+  "summary": "Pagamento feito e entrega ausente. Que documentos provam a compra, que opções a lei oferece ao comprador e por que a notificação escrita importa.",
+  "cover": "img/equipamento-profissional-pago-e-nao-entregue-o-que-fazer.webp",
+  "coverAlt": "Sala de exame vazia, com carrinho sem aparelho, cabo desconectado no chão e uma nota sobre a bancada, à noite",
+  "reading": 2
+ },
+ {
+  "title": "Comprei um produto de alto valor e o fornecedor não resolve o defeito. Quais são os caminhos?",
+  "slug": "produto-de-alto-valor-com-defeito-e-sem-solucao-do-fornecedor",
+  "area": "patrimonio",
+  "date": "2026-12-02",
+  "summary": "Vício, entrega diferente do contratado e recusa de solução: as alternativas do CDC, a contagem dos 30 dias e os prazos de 30 e 90 dias para reclamar.",
+  "cover": "img/produto-de-alto-valor-com-defeito-e-sem-solucao-do-fornecedor.webp",
+  "coverAlt": "Televisão grande ainda em sua caixa aberta, tela apagada, com um comprovante e uma caneta no chão de uma sala escura",
+  "reading": 2
+ },
+ {
+  "title": "A obra ou a manutenção causou danos ao meu imóvel. O que provar e a quem exigir a reparação?",
+  "slug": "obra-ou-manutencao-danificou-o-imovel-o-que-provar",
+  "area": "patrimonio",
+  "date": "2026-12-02",
+  "summary": "Fotos, contrato, orçamentos e laudo: o que reunir quando a obra ou o serviço deixa danos no imóvel, e os prazos do CDC e do Código Civil.",
+  "cover": "img/obra-ou-manutencao-danificou-o-imovel-o-que-provar.webp",
+  "coverAlt": "Mão com lanterna iluminando uma rachadura e uma mancha de umidade em uma parede, com trena e celular sobre uma escada",
+  "reading": 2
+ },
+ {
+  "title": "O imóvel na planta foi entregue diferente do contratado. Como comparar e o que registrar?",
+  "slug": "imovel-na-planta-entregue-diferente-do-contratado",
+  "area": "patrimonio",
+  "date": "2026-12-02",
+  "summary": "Material de venda, contrato, memorial descritivo e entrega: como comparar o prometido com o recebido e o que registrar antes de assinar o termo de recebimento.",
+  "cover": "img/imovel-na-planta-entregue-diferente-do-contratado.webp",
+  "coverAlt": "Pessoa de costas em uma sala vazia de apartamento novo, com a planta impressa e uma pasta de documentos, diante de piso bruto e da janela com a cidade ao anoitecer",
+  "reading": 2
+ },
+ {
   "title": "O plano de saúde negou o tratamento, o exame ou a cirurgia que o médico prescreveu. E agora?",
   "slug": "plano-de-saude-negou-tratamento-exame-ou-cirurgia-prescritos",
   "area": "plano-de-saude",

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://consumidor.lucasladeia.com.br/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -12,8 +12,38 @@
   </url>
   <url>
     <loc>https://consumidor.lucasladeia.com.br/artigos/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://consumidor.lucasladeia.com.br/patrimonio/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://consumidor.lucasladeia.com.br/artigos/viagem-internacional-comprometida-despesas-e-responsabilidade.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://consumidor.lucasladeia.com.br/artigos/equipamento-profissional-pago-e-nao-entregue-o-que-fazer.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://consumidor.lucasladeia.com.br/artigos/produto-de-alto-valor-com-defeito-e-sem-solucao-do-fornecedor.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://consumidor.lucasladeia.com.br/artigos/obra-ou-manutencao-danificou-o-imovel-o-que-provar.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://consumidor.lucasladeia.com.br/artigos/imovel-na-planta-entregue-diferente-do-contratado.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://consumidor.lucasladeia.com.br/artigos/plano-de-saude-negou-tratamento-exame-ou-cirurgia-prescritos.html</loc>
