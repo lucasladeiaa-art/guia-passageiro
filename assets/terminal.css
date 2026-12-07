@@ -189,6 +189,8 @@ body .tp-kiosk-go:hover { background: rgba(245,201,119,.16); color: #fff; }
 }
 .tp-row-head h2 { margin: 0; font-size: 1.3rem; line-height: 1.15; }
 .tp-row-head p { margin: .15rem 0 0; font-size: .86rem; line-height: 1.35; color: var(--muted); }
+.tp-row-head p a { color: var(--tp-amb); text-decoration: none; }
+.tp-row-head p a:hover, .tp-row-head p a:focus-visible { text-decoration: underline; }
 .tp-row-head > div { min-width: 0; }
 .tp-row-count { align-self: flex-start; padding-top: .3rem; }
 @media (max-width: 759px) {
