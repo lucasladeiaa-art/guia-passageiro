@@ -360,223 +360,223 @@
   "reading": 3
  },
  {
-  "title": "O plano de saúde negou o tratamento, o exame ou a cirurgia que o médico prescreveu. E agora?",
+  "title": "O plano de saúde negou o tratamento, o exame ou a cirurgia que meu médico pediu. O que faço?",
   "slug": "plano-de-saude-negou-tratamento-exame-ou-cirurgia-prescritos",
   "area": "plano-de-saude",
   "date": "2026-11-10",
-  "summary": "A negativa precisa vir por escrito, com o fundamento e o número de protocolo. O rol da ANS é referência básica, e a prescrição, o laudo e os prazos da regulamentação organizam o que fazer em seguida.",
+  "summary": "O plano de saúde negou o que meu médico prescreveu. Veja o que a negativa significa, o que a Lei 9.656 e o STF dizem sobre o que está fora do rol e o que pedir por escrito.",
   "cover": "img/plano-de-saude-negou-tratamento-exame-ou-cirurgia-prescritos.webp",
   "coverAlt": "Mulher sentada sozinha em um corredor de hospital à noite, lendo uma prescrição",
-  "reading": 12
+  "reading": 13
  },
  {
-  "title": "O plano autorizou o procedimento e depois negou, cancelou ou atrasou. O que fazer?",
+  "title": "O plano autorizou meu procedimento e depois negou, cancelou ou atrasou. O que faço?",
   "slug": "plano-de-saude-autorizou-e-depois-negou-ou-atrasou-o-atendimento",
   "area": "plano-de-saude",
   "date": "2026-11-10",
-  "summary": "A autorização e a realização do atendimento têm prazos diferentes. A RN 566/2022 fixa os prazos máximos da ANS, e o cancelamento de uma guia já emitida também precisa vir por escrito, com fundamento.",
+  "summary": "O plano de saúde autorizou o procedimento e depois negou, cancelou ou atrasou. Veja a diferença entre autorizar e realizar, os prazos de atendimento e o reembolso.",
   "cover": "img/plano-de-saude-autorizou-e-depois-negou-ou-atrasou-o-atendimento.webp",
   "coverAlt": "Mãos sobre uma autorização médica amassada em uma mesa de cozinha, à luz de um abajur, com o telefone ao lado",
-  "reading": 11
+  "reading": 12
  },
  {
-  "title": "Meu nome foi incluído em cadastro de inadimplentes por uma dívida que eu não reconheço. O que fazer?",
+  "title": "Meu nome foi negativado por uma dívida que eu não reconheço. O que faço?",
   "slug": "meu-nome-foi-incluido-em-cadastro-por-divida-que-nao-reconheco",
   "area": "bancos",
   "date": "2026-11-10",
-  "summary": "O cadastro precisa ser verdadeiro e comunicado por escrito antes da inscrição. Extraia o apontamento, reúna os comprovantes e veja os prazos de correção, de exclusão após o pagamento e a ressalva da Súmula 385 do STJ.",
+  "summary": "Meu nome foi para o cadastro de inadimplentes por uma dívida que não reconheço. Veja o que a lei exige do cadastro, a ressalva da Súmula 385 e o que pedir por escrito.",
   "cover": "img/meu-nome-foi-incluido-em-cadastro-por-divida-que-nao-reconheco.webp",
   "coverAlt": "Homem sentado à mesa à noite, com a mão na testa, diante de um envelope e de uma carta, com chuva na janela",
-  "reading": 10
+  "reading": 11
  },
  {
-  "title": "A fatura de energia ou de telefonia veio com um valor que eu não reconheço. O que fazer?",
+  "title": "Minha fatura de energia ou telefonia veio com um valor que eu não reconheço. O que faço?",
   "slug": "fatura-de-energia-ou-telefonia-com-valor-que-nao-reconheco",
   "area": "contas",
   "date": "2026-11-10",
-  "summary": "A fatura precisa ser clara e conferível. Impugne o lançamento com protocolo, guarde as faturas anteriores e os comprovantes, e entenda em que condições a devolução do que foi pago a maior pode ser pedida.",
+  "summary": "Minha fatura de energia ou de telefonia veio com um valor que não reconheço. Veja como conferir, contestar por escrito e onde reclamar.",
   "cover": "img/fatura-de-energia-ou-telefonia-com-valor-que-nao-reconheco.webp",
   "coverAlt": "Mão apontando para uma fatura desfocada sobre o balcão da cozinha, ao lado de uma calculadora e de um copo d'água",
-  "reading": 10
+  "reading": 11
  },
  {
-  "title": "Sou médico e perdi o voo e um compromisso financeiro: posso ser ressarcido?",
+  "title": "Perdi o voo e um compromisso de trabalho por culpa da companhia. Posso ser ressarcido?",
   "slug": "sou-medico-perdi-o-voo-e-um-compromisso-financeiro-posso-ser-ressarcido",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Plantão, cirurgia ou agenda perdidos por falha da companhia aérea: o que pode ser pedido, como provar a renda e o que fazer ainda no aeroporto.",
+  "summary": "Perdi o voo e um compromisso financeiro por falha da companhia. Veja o que pode ser pedido, como provar o que deixei de ganhar e quais prazos valem.",
   "cover": "img/sou-medico-perdi-o-voo-e-um-compromisso-financeiro-posso-ser-ressarcido.webp",
   "coverAlt": "Médico de costas, com jaleco no braço, olhando um avião na pista molhada pela janela do aeroporto à noite",
-  "reading": 9
+  "reading": 10
  },
  {
-  "title": "Fui impedido de embarcar por overbooking: quais são os meus direitos?",
+  "title": "Fui impedido de embarcar por overbooking. Quais são os meus direitos?",
   "slug": "overbooking-fui-impedido-de-embarcar-quais-sao-meus-direitos",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Preterição de embarque: compensação imediata em DES, voluntários, reacomodação, reembolso, assistência e o que fazer no portão.",
+  "summary": "Fui impedido de embarcar por overbooking. Veja as alternativas da companhia, a assistência material, o reembolso e o que fazer no portão.",
   "cover": "img/overbooking-fui-impedido-de-embarcar-quais-sao-meus-direitos.webp",
   "coverAlt": "Passageiro com mala de rodinhas parado diante do portão de embarque enquanto outros entram na ponte",
-  "reading": 6
+  "reading": 7
  },
  {
-  "title": "Como pedir o reembolso da passagem aérea e em quanto tempo o dinheiro deve voltar?",
+  "title": "Quero meu dinheiro de volta da passagem aérea. Em quanto tempo ele deve voltar?",
   "slug": "como-pedir-reembolso-de-passagem-aerea-e-qual-o-prazo",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Reembolso integral ou com multa, prazo de 7 dias, crédito só com concordância e taxas que sempre voltam, segundo a Resolução ANAC 400.",
+  "summary": "Quero o reembolso da passagem aérea. Veja quando ele é integral, em quantos dias o dinheiro deve voltar e por que você não é obrigado a aceitar só crédito.",
   "cover": "img/como-pedir-reembolso-de-passagem-aerea-e-qual-o-prazo.webp",
   "coverAlt": "Mãos segurando um celular ao lado de um cartão de embarque em uma sala de aeroporto à noite",
   "reading": 6
  },
  {
-  "title": "A companhia aérea mudou o horário do meu voo: posso remarcar ou pedir reembolso?",
+  "title": "A companhia mudou o horário do meu voo. Posso remarcar ou pedir meu dinheiro de volta?",
   "slug": "companhia-aerea-mudou-o-horario-do-voo-o-que-posso-fazer",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Alteração programada de voo: aviso de 72 horas, mudanças acima de 30 minutos ou 1 hora e a escolha entre reacomodação e reembolso integral.",
+  "summary": "A companhia mudou o horário do meu voo. Veja a antecedência mínima de 72 horas, quando posso escolher entre reacomodação e reembolso integral e o que fazer.",
   "cover": "img/companhia-aerea-mudou-o-horario-do-voo-o-que-posso-fazer.webp",
   "coverAlt": "Mulher sentada na cama de um hotel olhando o notebook, com o aeroporto iluminado ao fundo",
-  "reading": 5
+  "reading": 6
  },
  {
   "title": "Minha mala não chegou. Quanto tempo a companhia tem para devolver e o que posso pedir enquanto espero?",
   "slug": "minha-mala-nao-chegou-quanto-tempo-a-companhia-tem-para-devolver",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Prazos de 7 e 21 dias, despesas emergenciais fora de casa, indenização se a mala não aparecer e protesto no voo internacional.",
+  "summary": "Minha mala não chegou. Veja em quantos dias a companhia deve devolver, o que posso comprar e pedir de ressarcimento enquanto espero e o que fazer se ela não aparecer.",
   "cover": "img/minha-mala-nao-chegou-quanto-tempo-a-companhia-tem-para-devolver.webp",
   "coverAlt": "Passageiro com mochila no balcão de bagagens do aeroporto à noite, com uma mala em um carrinho em primeiro plano",
-  "reading": 5
- },
- {
-  "title": "Abri a mala em casa e estava quebrada ou faltavam objetos: ainda dá para reclamar?",
-  "slug": "mala-chegou-quebrada-ou-violada-como-pedir-indenizacao",
-  "area": "passageiro",
-  "date": "2026-11-04",
-  "summary": "Dano ou furto percebido após sair do aeroporto: protesto escrito em 7 dias, provas do conteúdo, item frágil e o que a companhia deve fazer.",
-  "cover": "img/mala-chegou-quebrada-ou-violada-como-pedir-indenizacao.webp",
-  "coverAlt": "Mala rígida quebrada sendo fotografada com um celular em ambiente escuro",
   "reading": 6
  },
  {
-  "title": "Quais são os direitos do passageiro quando o voo atrasa ou é cancelado?",
+  "title": "Abri a mala em casa e ela estava quebrada ou faltavam objetos. Ainda posso reclamar?",
+  "slug": "mala-chegou-quebrada-ou-violada-como-pedir-indenizacao",
+  "area": "passageiro",
+  "date": "2026-11-04",
+  "summary": "Abri a mala em casa e ela estava quebrada ou faltavam objetos. Veja o protesto em até 7 dias, como provar o que havia dentro e o que a companhia deve fazer.",
+  "cover": "img/mala-chegou-quebrada-ou-violada-como-pedir-indenizacao.webp",
+  "coverAlt": "Mala rígida quebrada sendo fotografada com um celular em ambiente escuro",
+  "reading": 7
+ },
+ {
+  "title": "Meu voo atrasou ou foi cancelado. O que a companhia tem de me dar?",
   "slug": "quais-sao-os-direitos-do-passageiro-em-atraso-ou-cancelamento-de-voo",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Guia rápido da Resolução ANAC 400 com as mudanças de 2026: alimentação após 2 horas, hotel após 4 horas, reacomodação e reembolso.",
+  "summary": "Meu voo atrasou ou foi cancelado. Veja a assistência material que vale desde 26 de outubro de 2026, as alternativas depois de 4 horas e o que registrar.",
   "cover": "img/quais-sao-os-direitos-do-passageiro-em-atraso-ou-cancelamento-de-voo.webp",
   "coverAlt": "Fila longa de passageiros com malas diante do balcão de uma companhia aérea à noite",
   "reading": 6
  },
  {
-  "title": "Atraso ou cancelamento de voo dá direito a indenização por danos morais?",
+  "title": "Meu voo atrasou ou foi cancelado. Tenho direito a indenização por dano moral?",
   "slug": "atraso-de-voo-da-direito-a-indenizacao-por-danos-morais",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "O dano moral em voo não é presumido: o que diz o art. 251-A do CBA, o que o STJ considera e como reunir provas desde o aeroporto.",
+  "summary": "Meu voo atrasou ou foi cancelado. Veja o que a lei e o STJ dizem sobre dano moral, o que costuma ir além do mero aborrecimento e como provar.",
   "cover": "img/atraso-de-voo-da-direito-a-indenizacao-por-danos-morais.webp",
   "coverAlt": "Homem sentado sozinho em cadeiras do aeroporto vazio à noite, cabeça baixa",
-  "reading": 5
- },
- {
-  "title": "Passageiro com deficiência ou mobilidade reduzida: quais são os direitos no aeroporto e no avião?",
-  "slug": "passageiro-com-deficiencia-quais-sao-os-direitos-no-aviao",
-  "area": "passageiro",
-  "date": "2026-11-04",
-  "summary": "Resolução ANAC 280: prazos de aviso, acompanhante, recusa de embarque, cadeira de rodas extraviada e atendimento prioritário.",
-  "cover": "img/passageiro-com-deficiencia-quais-sao-os-direitos-no-aviao.webp",
-  "coverAlt": "Passageiro em cadeira de rodas sendo conduzido por funcionária pela ponte de embarque à noite",
   "reading": 6
  },
  {
-  "title": "Criança ou adolescente pode viajar de avião sem os pais? Que autorização é exigida?",
+  "title": "Tenho deficiência ou mobilidade reduzida e vou viajar de avião. Quais são os meus direitos?",
+  "slug": "passageiro-com-deficiencia-quais-sao-os-direitos-no-aviao",
+  "area": "passageiro",
+  "date": "2026-11-04",
+  "summary": "Tenho deficiência ou mobilidade reduzida e vou viajar de avião. Veja quem é PNAE, a assistência no aeroporto, o acompanhante e o que fazer se recusarem o embarque.",
+  "cover": "img/passageiro-com-deficiencia-quais-sao-os-direitos-no-aviao.webp",
+  "coverAlt": "Passageiro em cadeira de rodas sendo conduzido por funcionária pela ponte de embarque à noite",
+  "reading": 7
+ },
+ {
+  "title": "Meu filho vai viajar de avião sem os pais. Que autorização é exigida?",
   "slug": "crianca-pode-viajar-de-aviao-sozinha-autorizacao",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "ECA e Resoluções CNJ 295/2019 e 131/2011: quando a autorização é exigida, viagem nacional e internacional e documentos para o embarque.",
+  "summary": "Meu filho vai viajar de avião sem os pais. Veja quando a lei exige autorização, o que muda no voo internacional e como funciona a autorização eletrônica.",
   "cover": "img/crianca-pode-viajar-de-aviao-sozinha-autorizacao.webp",
   "coverAlt": "Criança com mochila caminhando ao lado de um adulto em um terminal de aeroporto à noite",
   "reading": 5
  },
  {
-  "title": "Voo internacional atrasado, cancelado ou com mala extraviada: vale o Código do Consumidor ou a Convenção de Montreal?",
+  "title": "Meu voo internacional atrasou, foi cancelado ou perdi a mala. Vale o Código do Consumidor ou a Convenção de Montreal?",
   "slug": "voo-internacional-cdc-ou-convencao-de-montreal",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Temas 210 e 1.240 do STF: dano material pela Convenção de Montreal, dano moral pelo CDC, limites em DES e prazos de protesto.",
+  "summary": "Meu voo internacional atrasou, foi cancelado ou a mala sumiu. Veja quando vale o Código do Consumidor, quando vale a Convenção de Montreal e os prazos de cada um.",
   "cover": "img/voo-internacional-cdc-ou-convencao-de-montreal.webp",
   "coverAlt": "Passageiro com passaporte na mão diante de um painel de voos em um terminal internacional à noite",
   "reading": 6
  },
  {
-  "title": "Como reclamar da companhia aérea na ANAC e no consumidor.gov.br?",
+  "title": "A companhia aérea não resolveu meu problema. Como reclamo na Anac e no consumidor.gov.br?",
   "slug": "como-reclamar-da-companhia-aerea-na-anac",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Passo a passo: atendimento da companhia, plataforma Anac Passageiro, consumidor.gov.br e Procon, com prazos e o que incluir.",
+  "summary": "A companhia aérea não resolveu meu problema. Veja como reclamar na Anac e no consumidor.gov.br, o que anexar e em quantos dias a companhia deve responder.",
   "cover": "img/como-reclamar-da-companhia-aerea-na-anac.webp",
   "coverAlt": "Pessoa digitando no notebook à noite com cartão de embarque, recibos e passaporte sobre a mesa",
-  "reading": 4
+  "reading": 5
  },
  {
-  "title": "Qual é o prazo para reclamar ou processar a companhia aérea?",
+  "title": "Quanto tempo tenho para processar a companhia aérea?",
   "slug": "qual-o-prazo-para-processar-a-companhia-aerea",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Prazos de protesto de bagagem (7 e 21 dias) e prazos para a ação: 5 anos pelo CDC e 2 anos pela Convenção de Montreal no dano material.",
+  "summary": "Quanto tempo tenho para processar a companhia aérea? Veja os cinco anos do Código do Consumidor, os dois anos da Convenção de Montreal e a contagem de cada um.",
   "cover": "img/qual-o-prazo-para-processar-a-companhia-aerea.webp",
   "coverAlt": "Cartões de embarque, pasta de documentos e ampulheta sobre uma mesa escura",
   "reading": 5
  },
  {
-  "title": "Perdi a conexão porque o primeiro voo atrasou: quais são os meus direitos?",
+  "title": "Perdi a conexão porque o primeiro voo atrasou. Quais são os meus direitos?",
   "slug": "perdi-a-conexao-por-atraso-do-voo-quais-sao-meus-direitos",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Conexão perdida por causa da companhia: reacomodação até em outra empresa, reembolso com volta à origem e assistência material.",
+  "summary": "Perdi a conexão porque o primeiro voo atrasou. Veja a reacomodação, o reembolso e a assistência material quando a causa é da companhia.",
   "cover": "img/perdi-a-conexao-por-atraso-do-voo-quais-sao-meus-direitos.webp",
   "coverAlt": "Passageiro correndo com mala de rodinhas por um corredor de aeroporto vazio à noite",
   "reading": 5
  },
  {
-  "title": "Comprei a passagem e desisti: posso cancelar em 24 horas sem multa?",
+  "title": "Comprei a passagem e desisti. Posso cancelar em 24 horas sem multa?",
   "slug": "posso-desistir-da-passagem-aerea-em-24-horas-sem-multa",
   "area": "passageiro",
   "date": "2026-11-04",
-  "summary": "Regra das 24 horas da ANAC, compra com 7 dias de antecedência, multa limitada, no-show na ida e correção de nome sem ônus.",
+  "summary": "Comprei a passagem aérea e desisti. Veja a regra das 24 horas sem multa, a condição dos 7 dias de antecedência e o que fazer depois do prazo.",
   "cover": "img/posso-desistir-da-passagem-aerea-em-24-horas-sem-multa.webp",
   "coverAlt": "Pessoa sentada no sofá à noite olhando o celular, com uma mala perto da porta",
   "reading": 5
  },
  {
-  "title": "Meu voo foi cancelado. Quais são meus direitos?",
+  "title": "Meu voo foi cancelado. Quais são os meus direitos?",
   "slug": "meu-voo-foi-cancelado-quais-sao-meus-direitos",
   "area": "passageiro",
   "date": "2026-10-29",
-  "summary": "Reacomodação, reembolso, alimentação, hotel e overbooking: o que as regras da ANAC em vigor garantem a quem teve o voo cancelado e o que fazer no aeroporto.",
+  "summary": "Meu voo foi cancelado. Veja as três alternativas à sua escolha, a assistência material, o reembolso e o que registrar desde o aeroporto.",
   "cover": "img/meu-voo-foi-cancelado-quais-sao-meus-direitos.webp",
   "coverAlt": "Painel de embarque à noite com voos cancelados, chuva na vidraça",
-  "reading": 11
+  "reading": 12
  },
  {
-  "title": "Voo atrasado ou cancelado me fez perder um compromisso de trabalho. Posso pedir indenização pelo que deixei de ganhar?",
+  "title": "O atraso ou cancelamento do voo me fez perder um compromisso de trabalho. Posso pedir o que deixei de ganhar?",
   "slug": "voo-atrasado-compromisso-perdido-indenizacao",
   "area": "passageiro",
   "date": "2026-10-28",
-  "summary": "Lucros cessantes e perda de uma chance: o que diferencia as duas indenizações, que provas reunir e qual é o prazo em voos nacionais e internacionais.",
+  "summary": "O atraso ou cancelamento do voo me fez perder um compromisso de trabalho. Veja o que pode ser pedido e como provar o lucro que deixei de obter.",
   "cover": "img/voo-atrasado-compromisso-perdido-indenizacao.webp",
   "coverAlt": "Passageiro de costas diante do painel do aeroporto com um voo cancelado",
-  "reading": 4
+  "reading": 5
  },
  {
-  "title": "Minha mala não chegou ou chegou danificada. O que fazer ainda no aeroporto?",
+  "title": "Minha mala não chegou ou chegou danificada. O que faço ainda no aeroporto?",
   "slug": "mala-extraviada-ou-danificada-o-que-fazer-no-aeroporto",
   "area": "passageiro",
   "date": "2026-10-28",
-  "summary": "O que registrar antes de sair do aeroporto, os prazos que valem no voo nacional e no internacional e o que a lei diz sobre a indenização.",
+  "summary": "Minha mala não chegou ou chegou danificada. Veja o protesto no aeroporto, os prazos de 7 e 21 dias e o que a lei diz sobre a indenização.",
   "cover": "img/mala-extraviada-ou-danificada-o-que-fazer-no-aeroporto.webp",
   "coverAlt": "Homem com uma mochila diante da esteira de bagagens vazia, à noite, com chuva na janela do aeroporto",
-  "reading": 13
+  "reading": 14
  }
 ]
