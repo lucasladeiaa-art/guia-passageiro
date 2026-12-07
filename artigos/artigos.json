@@ -1,5 +1,115 @@
 [
  {
+  "title": "Cheguei à hospedagem no exterior e ela era diferente do anúncio. O que posso fazer?",
+  "slug": "hospedagem-no-exterior-diferente-do-anuncio-o-que-fazer-e-quem-responde",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "A hospedagem que reservei no exterior não era a do anúncio. Veja o que o CDC permite pedir, contra quem, como registrar na chegada e se dá para reclamar no Brasil.",
+  "cover": "img/hospedagem-no-exterior-diferente-do-anuncio-o-que-fazer-e-quem-responde.webp",
+  "coverAlt": "Quarto de hospedagem escuro, com tinta descascando nas paredes, e um tablet sobre a cama mostrando a foto desfocada de um quarto luxuoso, com um passaporte na mesa lateral",
+  "reading": 4
+ },
+ {
+  "title": "Meu voo foi cancelado e comprei outra passagem para chegar. Posso pedir o valor de volta?",
+  "slug": "comprei-outra-passagem-porque-o-voo-foi-cancelado-posso-pedir-o-valor-de-volta",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "Meu voo foi cancelado e comprei outra passagem por conta própria. Veja quando esse gasto pode ser pedido à companhia, o que provar e quais prazos valem.",
+  "cover": "img/comprei-outra-passagem-porque-o-voo-foi-cancelado-posso-pedir-o-valor-de-volta.webp",
+  "coverAlt": "Celular sobre uma mesa escura com a tela de reservas desfocada, um comprovante amassado e um cartão, com as luzes de uma pista de aeroporto ao fundo",
+  "reading": 4
+ },
+ {
+  "title": "Paguei uma compra pela internet e o produto não chegou. Posso pedir o dinheiro de volta, mesmo sendo importado?",
+  "slug": "paguei-pela-compra-online-e-o-produto-nao-chegou-posso-pedir-o-dinheiro-de-volta",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Paguei uma compra pela internet e o produto não chegou, nem o importado. Veja o que o CDC e o Decreto 7.962/2013 permitem pedir, a quem e quais passos seguir.",
+  "cover": "img/paguei-pela-compra-online-e-o-produto-nao-chegou-posso-pedir-o-dinheiro-de-volta.webp",
+  "coverAlt": "Corredor de apartamento à noite, com o chão vazio diante da porta e um celular com uma tela de rastreamento desfocada e uma rota parada",
+  "reading": 4
+ },
+ {
+  "title": "Minha mala sumiu com equipamento de trabalho dentro. O que posso pedir e como provo?",
+  "slug": "mala-extraviada-com-equipamento-de-trabalho-ou-objetos-de-valor-o-que-provar",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "Minha mala foi extraviada com câmera, notebook ou ferramentas de trabalho. Veja o limite de indenização, a declaração de valor e como provar o que havia dentro.",
+  "cover": "img/mala-extraviada-com-equipamento-de-trabalho-ou-objetos-de-valor-o-que-provar.webp",
+  "coverAlt": "Mala rígida aberta no chão de um saguão de bagagens vazio, à noite, com o encaixe de espuma de um equipamento vazio e uma etiqueta ao lado",
+  "reading": 4
+ },
+ {
+  "title": "O fornecedor do meu evento cancelou, ou eu cancelei, e ficaram com o valor pago. O que posso pedir de volta?",
+  "slug": "o-fornecedor-do-meu-evento-cancelou-e-reteve-o-valor-pago-o-que-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "O fornecedor do meu evento cancelou, ou eu desisti, e retiveram o valor pago. Veja quando a devolução é devida, quando a multa pode ser reduzida e o que reunir.",
+  "cover": "img/o-fornecedor-do-meu-evento-cancelou-e-reteve-o-valor-pago-o-que-fazer.webp",
+  "coverAlt": "Espaço de eventos vazio à noite, com cadeiras empilhadas, mesas cobertas, luzes apagadas e um contrato dobrado e um recibo sobre uma das mesas",
+  "reading": 4
+ },
+ {
+  "title": "Comprei duas passagens separadas e perdi a conexão. Quem responde?",
+  "slug": "perdi-a-conexao-com-passagens-compradas-separadamente-quem-responde",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "Comprei dois bilhetes separados e perdi a conexão porque o primeiro voo atrasou. Veja quando a companhia responde, o papel da agência e o que registrar.",
+  "cover": "img/perdi-a-conexao-com-passagens-compradas-separadamente-quem-responde.webp",
+  "coverAlt": "Dois cartões de embarque separados sobre uma mesa escura, ao lado de um passaporte, com um painel de voos desfocado ao fundo",
+  "reading": 4
+ },
+ {
+  "title": "O banco descontou um valor da minha conta e eu não autorizei. O que fazer?",
+  "slug": "o-banco-descontou-valor-da-minha-conta-sem-autorizacao-o-que-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "O banco descontou um valor da minha conta que eu não autorizei. Veja como contestar, quem precisa provar a autorização, quando cabe devolução em dobro e onde reclamar.",
+  "cover": "img/o-banco-descontou-valor-da-minha-conta-sem-autorizacao-o-que-fazer.webp",
+  "coverAlt": "Celular com o extrato de um aplicativo bancário desfocado sobre uma mesa escura, com uma lupa sobre uma linha, um caderno e uma caneta ao lado",
+  "reading": 4
+ },
+ {
+  "title": "Fiquei doente durante a viagem e perdi o voo de volta. Posso remarcar ou receber o dinheiro?",
+  "slug": "fiquei-doente-na-viagem-e-perdi-o-voo-de-volta-o-que-fazer",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "Fiquei doente na viagem e perdi o voo de volta. Veja o que a regra geral prevê, o que fazer antes do horário do voo e como usar atestado e seguro-viagem.",
+  "cover": "img/fiquei-doente-na-viagem-e-perdi-o-voo-de-volta-o-que-fazer.webp",
+  "coverAlt": "Quarto de hotel à noite, com uma mala de mão ao lado da cama e, na mesa de cabeceira, termômetro, comprimidos, um papel dobrado e o celular com um aplicativo de voos",
+  "reading": 4
+ },
+ {
+  "title": "Apareceu na fatura do cartão uma compra que eu não fiz. O que fazer?",
+  "slug": "o-cartao-lancou-uma-compra-que-nao-fiz-o-que-fazer-e-quem-responde",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Apareceu na fatura do cartão uma compra que eu não fiz. Veja como bloquear, contestar, quem precisa provar a autorização e onde reclamar se o estorno for negado.",
+  "cover": "img/o-cartao-lancou-uma-compra-que-nao-fiz-o-que-fazer-e-quem-responde.webp",
+  "coverAlt": "Cartão escuro sem marcações ao lado de um celular com uma notificação desfocada e de uma fatura impressa com uma linha circulada, sobre uma mesa à noite",
+  "reading": 4
+ },
+ {
+  "title": "Sofri um prejuízo alto por falha de uma empresa. Como documento o dano?",
+  "slug": "sofri-um-prejuizo-alto-por-falha-de-uma-empresa-como-documentar-o-dano",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Sofri um prejuízo alto por falha de uma empresa. Veja como reunir contrato, prova da falha e do valor perdido, o que é ata notarial e o que costuma ficar de fora.",
+  "cover": "img/sofri-um-prejuizo-alto-por-falha-de-uma-empresa-como-documentar-o-dano.webp",
+  "coverAlt": "Mesa escura à noite com pastas organizadas, recibos impressos, um notebook, um celular, anotações dispostas em linha do tempo e uma almofada de carimbo",
+  "reading": 4
+ },
+ {
+  "title": "O plano de saúde negou o medicamento de alto custo que o médico receitou. O que a lei diz?",
+  "slug": "o-plano-de-saude-negou-medicamento-de-alto-custo-o-que-a-lei-diz",
+  "area": "plano-de-saude",
+  "date": "2026-12-07",
+  "summary": "O plano negou o medicamento de alto custo que o médico receitou. Veja o que a Lei 9.656 diz sobre uso domiciliar e antineoplásico oral, e os critérios do STF para o que está fora do rol.",
+  "cover": "img/o-plano-de-saude-negou-medicamento-de-alto-custo-o-que-a-lei-diz.webp",
+  "coverAlt": "Caixa de medicamento sem marca e cartelas sobre a mesa de cabeceira de um quarto de hospital à noite, ao lado de uma receita dobrada e de um abajur aceso",
+  "reading": 4
+ },
+ {
   "title": "O carro zero-quilômetro apresentou defeito grave. Quais são os caminhos e o que documentar?",
   "slug": "veiculo-zero-quilometro-com-defeito-grave-caminhos-e-provas",
   "area": "patrimonio",
@@ -330,7 +440,7 @@
   "reading": 5
  },
  {
-  "title": "Minha mala não chegou: quanto tempo a companhia tem para devolver e o que posso cobrar enquanto espero?",
+  "title": "Minha mala não chegou. Quanto tempo a companhia tem para devolver e o que posso pedir enquanto espero?",
   "slug": "minha-mala-nao-chegou-quanto-tempo-a-companhia-tem-para-devolver",
   "area": "passageiro",
   "date": "2026-11-04",

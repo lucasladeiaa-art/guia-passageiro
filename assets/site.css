@@ -246,3 +246,42 @@ body .gp-bridge a { display: inline; padding: 0; color: #fff; font-weight: 600; 
 .gp-storm-fog { -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 35%, #000 62%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0%, #000 35%, #000 62%, transparent 100%); height: 60%; bottom: 0; }
 .gp-next li strong a { color: inherit; text-decoration: none; }
 .gp-next li strong a:hover { color: var(--brass); }
+
+/* ===== Padrão de leitura: tempo, FAQ, cartão de ação e assinatura ===== */
+.gp .gp-page-head h1 em { display: block; }
+.gp .leitura { display: inline-block; margin-left: .6rem; padding: .22rem .7rem; border: 1px solid var(--line-strong); border-radius: 999px; font-size: .88rem; font-weight: 700; letter-spacing: .02em; color: var(--ink); background: var(--sky-soft); vertical-align: middle; }
+.gp .post-body .faq { max-width: 46rem; margin: 2.2rem auto 0; }
+.gp .post-body .faq h2 { margin-top: 0; }
+.gp .post-body .faq details { border: 1px solid var(--line); border-radius: 12px; background: var(--card); margin: 0 0 .7rem; }
+.gp .post-body .faq summary { cursor: pointer; padding: .95rem 1.1rem; font-size: 1.08rem; font-weight: 700; line-height: 1.4; color: var(--ink); list-style-position: inside; }
+.gp .post-body .faq details[open] summary { color: var(--sky-2); }
+.gp .post-body .faq details p { margin: 0; padding: 0 1.1rem 1.05rem; }
+.gp .cartao-aviso { max-width: 46rem; margin: 2.4rem auto .7rem; font-family: var(--mono); font-size: 1rem; font-weight: 700; color: var(--brass); display: flex; align-items: center; gap: .6rem; }
+.gp .post-body .cartao-aviso { max-width: 46rem; margin: 2.4rem auto .7rem; }
+.gp .cartao-aviso::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; background: var(--brass); flex: none; }
+.gp .cartao { max-width: 28rem; margin: 0 auto 2rem; padding: 1rem 1.1rem .9rem; background: #F6F7FF; color: #0B0D1C; border-radius: 18px; border: 3px solid var(--brass); box-shadow: 0 18px 44px rgba(0,0,0,.5); break-inside: avoid; }
+.gp .cartao h2, .gp .cartao h3 { font-family: var(--font-display); color: #0B0D1C; margin: 0; }
+.gp .cartao .cartao-titulo { font-size: 1.25rem; line-height: 1.2; margin: 0 0 .5rem; padding-bottom: .5rem; border-bottom: 2px solid #0B0D1C; }
+.gp .cartao .cartao-sec { font-family: var(--mono); font-size: .8rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #3A2A00; margin: .8rem 0 .3rem; }
+.gp .post-body .cartao ol, .gp .post-body .cartao ul { margin: 0; padding-left: 1.25rem; }
+.gp .post-body .cartao li { font-size: .97rem; line-height: 1.3; color: #0B0D1C; margin: 0 0 .22rem; }
+.gp .post-body .cartao li::marker { color: #6A4A00; font-weight: 800; }
+.gp .post-body .cartao ol { padding-left: 1.4rem; }
+.gp .post-body .cartao ol li { font-weight: 600; }
+.gp .post-body .cartao .cartao-sec { font-size: .78rem; line-height: 1.2; color: #3A2A00; margin: .65rem 0 .25rem; padding: 0; border: 0; }
+.gp .post-body .cartao .cartao-rodape { font-size: .8rem; line-height: 1.3; color: #2A2D45; margin: .6rem 0 0; padding-top: .5rem; border-top: 1px solid #C5C9E6; }
+.gp .post-body .cartao ul.em-linha { list-style: none; padding: 0; margin: 0; }
+.gp .post-body .cartao ul.em-linha li { display: inline; font-size: .94rem; line-height: 1.38; margin: 0; }
+.gp .post-body .cartao ul.em-linha li + li::before { content: " \2022  "; color: #8A5A00; font-weight: 800; }
+.gp .cartao-acoes { max-width: 28rem; margin: -1rem auto 2rem; display: flex; gap: .6rem; flex-wrap: wrap; }
+.gp .cartao-acoes button { appearance: none; border: 1px solid var(--line-strong); background: var(--sky-soft); color: var(--ink); font: inherit; font-size: .95rem; font-weight: 700; padding: .55rem 1rem; border-radius: 999px; cursor: pointer; min-height: 2.75rem; }
+.gp .cartao-acoes button:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
+.gp .assinatura { max-width: 46rem; margin: 1.8rem auto 1rem; display: flex; align-items: center; gap: .9rem; }
+.gp .assinatura img { width: 3.5rem; height: 3.5rem; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--line-strong); }
+.gp .assinatura p { margin: 0 !important; font-size: 1rem !important; line-height: 1.4 !important; color: var(--ink) !important; }
+.gp .assinatura span { display: block; font-size: .88rem; color: var(--muted); }
+@media print {
+  .gp body, body.gp { background: #fff; }
+  .gp header, .gp footer, .gp .post-cover, .gp .post-head, .gp .faq, .gp .loop-leitura, .gp .assinatura, .gp .nota, .gp .cartao-aviso, .gp .cartao-acoes, .gp .post-body > :not(.cartao) { display: none !important; }
+  .gp .cartao { box-shadow: none; border-color: #000; max-width: none; }
+}
