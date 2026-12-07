@@ -1,5 +1,215 @@
 [
  {
+  "title": "Quero remarcar minha passagem aérea. Quanto pago de multa e de diferença?",
+  "slug": "quero-remarcar-minha-passagem-aerea-quanto-pago-de-multa-e-de-diferenca",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "Regras da ANAC para remarcar passagem: diferença de tarifa, variação da tarifa de embarque, limite da multa e a opção obrigatória de até 5%.",
+  "cover": "img/quero-remarcar-minha-passagem-aerea-quanto-pago-de-multa-e-de-diferenca.webp",
+  "coverAlt": "Calendário de mesa e passagem impressa com duas setas de datas trocadas, celular com tela de busca de voos desfocada e a alça de uma mala no canto, sobre uma mesa escura",
+  "reading": 3
+ },
+ {
+  "title": "Estou superendividado. Existe lei para renegociar todas as minhas dívidas de uma vez?",
+  "slug": "estou-superendividado-existe-lei-para-renegociar-todas-as-dividas",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "A Lei 14.181/2021 criou o processo de repactuação de dívidas para o superendividado. Veja quem pode pedir, o que entra, o prazo de cinco anos e o mínimo existencial.",
+  "cover": "img/estou-superendividado-existe-lei-para-renegociar-todas-as-dividas.webp",
+  "coverAlt": "Mesa de cozinha à noite com pilha de contas fechadas, calculadora, celular aceso, xícara fria e um abajur como única luz",
+  "reading": 3
+ },
+ {
+  "title": "Meu plano de saúde reajustou a mensalidade por causa da idade. Isso é permitido?",
+  "slug": "plano-de-saude-reajustou-a-mensalidade-por-idade-isso-e-permitido",
+  "area": "plano-de-saude",
+  "date": "2026-12-07",
+  "summary": "Reajuste do plano de saúde por mudança de faixa etária: quando a lei permite, o que precisa constar no contrato e a regra para quem já tem mais de 60 anos.",
+  "cover": "img/plano-de-saude-reajustou-a-mensalidade-por-idade-isso-e-permitido.webp",
+  "coverAlt": "Cartão de plano de saúde azul ao lado de uma conta impressa com gráfico de barras em alta, caixa de comprimidos e óculos sobre uma mesa escura",
+  "reading": 4
+ },
+ {
+  "title": "A companhia aérea me ofereceu crédito em vez de reembolso. Sou obrigado a aceitar?",
+  "slug": "a-companhia-aerea-me-ofereceu-credito-em-vez-de-reembolso-sou-obrigado-a-aceitar",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "A regra da ANAC: o reembolso só pode ser feito em créditos se o passageiro concordar. Veja o prazo de 7 dias, os meios de pagamento e como recusar o voucher.",
+  "cover": "img/a-companhia-aerea-me-ofereceu-credito-em-vez-de-reembolso-sou-obrigado-a-aceitar.webp",
+  "coverAlt": "Celular com tela desfocada de um voucher de companhia aérea ao lado de uma passagem impressa e um maço de notas sobre uma mesa escura, com a asa de um avião ao fundo na janela",
+  "reading": 3
+ },
+ {
+  "title": "Atrasei as parcelas do financiamento do imóvel. Posso perder a casa?",
+  "slug": "atrasei-as-parcelas-do-financiamento-do-imovel-posso-perder-a-casa",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Financiamento com alienação fiduciária: como funciona a intimação pelo cartório, o prazo de 15 dias para pagar, a consolidação da propriedade e o direito de preferência.",
+  "cover": "img/atrasei-as-parcelas-do-financiamento-do-imovel-posso-perder-a-casa.webp",
+  "coverAlt": "Porta de uma casa ao entardecer com um envelope fechado no degrau da entrada e um molho de chaves sobre uma mesa baixa no corredor iluminado",
+  "reading": 4
+ },
+ {
+  "title": "O plano de saúde cancelou meu contrato. Eles podem fazer isso?",
+  "slug": "plano-de-saude-cancelou-meu-contrato-eles-podem-fazer-isso",
+  "area": "plano-de-saude",
+  "date": "2026-12-07",
+  "summary": "Rescisão unilateral do plano de saúde individual ou familiar: só por fraude ou atraso superior a 60 dias com notificação, e nunca durante a internação.",
+  "cover": "img/plano-de-saude-cancelou-meu-contrato-eles-podem-fazer-isso.webp",
+  "coverAlt": "Cartão de plano de saúde partido ao meio sobre uma mesa de madeira escura, ao lado de um envelope fechado e de um celular com notificação",
+  "reading": 3
+ },
+ {
+  "title": "Errei o nome na passagem aérea. Posso corrigir sem pagar nada?",
+  "slug": "errei-o-nome-na-passagem-aerea-posso-corrigir-sem-pagar",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "Erro de nome, sobrenome ou agnome na passagem aérea deve ser corrigido sem custo, mas o pedido tem limite: o check-in. Veja a regra da ANAC e as exceções.",
+  "cover": "img/errei-o-nome-na-passagem-aerea-posso-corrigir-sem-pagar.webp",
+  "coverAlt": "Cartão de embarque sobre o balcão de check-in de um aeroporto à noite, com um círculo vermelho ao redor de uma linha desfocada do nome, ao lado de uma carteira de documentos azul",
+  "reading": 3
+ },
+ {
+  "title": "Paguei a dívida e meu nome continua negativado. O que fazer?",
+  "slug": "paguei-a-divida-e-meu-nome-continua-negativado-o-que-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Dívida paga e nome ainda sujo: o que o CDC diz sobre correção de cadastro, o prazo de cinco anos e o aviso prévio, e como pedir a baixa por escrito.",
+  "cover": "img/paguei-a-divida-e-meu-nome-continua-negativado-o-que-fazer.webp",
+  "coverAlt": "Notebook com um medidor de crédito em vermelho na tela, ao lado de um comprovante de pagamento carimbado e uma caneta sobre a mesa escura",
+  "reading": 3
+ },
+ {
+  "title": "Vou sair do imóvel alugado antes do fim do contrato. Pago a multa inteira?",
+  "slug": "vou-sair-do-imovel-alugado-antes-do-fim-do-contrato-pago-a-multa-inteira",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "A Lei do Inquilinato exige multa proporcional ao período cumprido, isenta quem é transferido pelo empregador e fixa 30 dias de aviso. Veja como calcular.",
+  "cover": "img/vou-sair-do-imovel-alugado-antes-do-fim-do-contrato-pago-a-multa-inteira.webp",
+  "coverAlt": "Sala de apartamento vazia à noite com caixas de mudança, um molho de chaves e um contrato de aluguel assinado no chão, e a janela com as luzes da cidade",
+  "reading": 4
+ },
+ {
+  "title": "O plano de saúde negou atendimento de urgência porque estou na carência. Pode?",
+  "slug": "plano-de-saude-negou-urgencia-porque-estou-na-carencia-pode",
+  "area": "plano-de-saude",
+  "date": "2026-12-07",
+  "summary": "Carência não vale para tudo. Veja o que a Lei 9.656 diz sobre emergência e urgência, o prazo máximo de 24 horas e o que fazer quando o plano nega.",
+  "cover": "img/plano-de-saude-negou-urgencia-porque-estou-na-carencia-pode.webp",
+  "coverAlt": "Corredor escuro de pronto-socorro à noite visto de uma cadeira de espera, com o guichê de recepção iluminado e uma prancheta sobre o balcão",
+  "reading": 3
+ },
+ {
+  "title": "Paguei uma cobrança que eu não devia. Tenho direito a receber em dobro?",
+  "slug": "paguei-uma-cobranca-indevida-tenho-direito-a-receber-em-dobro",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "O CDC garante a devolução em dobro de valor pago indevidamente, com correção e juros, salvo engano justificável. Veja quando vale e como pedir.",
+  "cover": "img/paguei-uma-cobranca-indevida-tenho-direito-a-receber-em-dobro.webp",
+  "coverAlt": "Dois boletos de pagamento idênticos lado a lado sobre uma mesa escura, um deles com uma marca roxa de conferido, ao lado de calculadora e caneta sob um abajur",
+  "reading": 3
+ },
+ {
+  "title": "A escola pode reter documentos ou barrar meu filho por mensalidade atrasada?",
+  "slug": "a-escola-pode-reter-documentos-ou-barrar-meu-filho-por-mensalidade-atrasada",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "A Lei 9.870/1999 proíbe suspender provas, reter documentos escolares e aplicar penalidades pedagógicas por inadimplência. Veja o que a escola pode e não pode fazer.",
+  "cover": "img/a-escola-pode-reter-documentos-ou-barrar-meu-filho-por-mensalidade-atrasada.webp",
+  "coverAlt": "Mochila escolar, pasta de documentos, caderno e uma guia de pagamento vencida sobre uma mesa de cozinha à noite, sob a luz de um abajur",
+  "reading": 3
+ },
+ {
+  "title": "O plano de saúde negou a terapia do meu filho com autismo. O que fazer?",
+  "slug": "plano-de-saude-negou-a-terapia-do-meu-filho-com-autismo-o-que-fazer",
+  "area": "plano-de-saude",
+  "date": "2026-12-07",
+  "summary": "Negativa de terapia para criança com autismo: o que a Lei 12.764, a Lei 14.454 e as normas da ANS dizem sobre método indicado pelo médico e número de sessões.",
+  "cover": "img/plano-de-saude-negou-a-terapia-do-meu-filho-com-autismo-o-que-fazer.webp",
+  "coverAlt": "Sala de terapia infantil à noite, com blocos de madeira coloridos sobre um tapete, uma cadeira pequena, abajur aceso e uma pasta de prescrição sobre a mesa",
+  "reading": 3
+ },
+ {
+  "title": "Estão me ameaçando e me constrangendo por causa de uma dívida. A lei permite?",
+  "slug": "estao-me-ameacando-e-me-constrangendo-por-causa-de-uma-divida-a-lei-permite",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "O CDC proíbe ameaça, constrangimento e exposição ao ridículo na cobrança de dívidas, e prevê pena de detenção. Veja o que registrar e onde reclamar.",
+  "cover": "img/estao-me-ameacando-e-me-constrangendo-por-causa-de-uma-divida-a-lei-permite.webp",
+  "coverAlt": "Celular aceso no chão de um apartamento escuro, com uma sequência de mensagens desfocadas, e a sombra de uma pessoa parada na porta ao fundo",
+  "reading": 3
+ },
+ {
+  "title": "Comprei pela internet e me arrependi. Tenho 7 dias para devolver?",
+  "slug": "comprei-pela-internet-e-me-arrependi-tenho-7-dias-para-devolver",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "O direito de arrependimento de 7 dias do CDC vale para compras fora da loja. Veja como contar o prazo, como pedir e o que a loja deve devolver.",
+  "cover": "img/comprei-pela-internet-e-me-arrependi-tenho-7-dias-para-devolver.webp",
+  "coverAlt": "Caixa de papelão aberta com um produto embalado numa sala escura, ao lado de um celular com aplicativo de compras e uma etiqueta de devolução sem texto legível",
+  "reading": 3
+ },
+ {
+  "title": "Fui atendido fora da rede do meu plano de saúde. Tenho direito a reembolso?",
+  "slug": "fui-atendido-fora-da-rede-do-plano-de-saude-tenho-direito-a-reembolso",
+  "area": "plano-de-saude",
+  "date": "2026-12-07",
+  "summary": "Reembolso do plano de saúde em urgência e emergência fora da rede credenciada: o que diz a Lei 9.656, o prazo de 30 dias e como pedir.",
+  "cover": "img/fui-atendido-fora-da-rede-do-plano-de-saude-tenho-direito-a-reembolso.webp",
+  "coverAlt": "Papéis amassados e uma fatura hospitalar aberta sobre uma mesa escura, ao lado de uma caneta e de um celular, com um corredor de hospital desfocado ao fundo",
+  "reading": 3
+ },
+ {
+  "title": "Posso quitar meu financiamento ou compra parcelada antes e pagar menos juros?",
+  "slug": "posso-quitar-meu-financiamento-ou-compra-parcelada-antes-e-pagar-menos-juros",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "O CDC garante a liquidação antecipada de dívida, total ou parcial, com redução proporcional dos juros e demais acréscimos. Veja como pedir o saldo.",
+  "cover": "img/posso-quitar-meu-financiamento-ou-compra-parcelada-antes-e-pagar-menos-juros.webp",
+  "coverAlt": "Contrato de empréstimo com caneta-tinteiro, tabela de amortização desfocada, pilha de moedas e celular com calculadora sobre uma mesa escura",
+  "reading": 3
+ },
+ {
+  "title": "A loja cancelou meu pedido dizendo que o preço estava errado. Posso exigir o valor anunciado?",
+  "slug": "a-loja-cancelou-meu-pedido-por-erro-de-preco-posso-exigir-o-valor-anunciado",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Pedido cancelado por erro de preço: o que o CDC diz sobre a oferta que obriga o fornecedor, o que muda se o erro era evidente e quais provas guardar.",
+  "cover": "img/a-loja-cancelou-meu-pedido-por-erro-de-preco-posso-exigir-o-valor-anunciado.webp",
+  "coverAlt": "Notebook em mesa escura mostrando uma página de loja desfocada com uma etiqueta de preço luminosa e um aviso vermelho de pedido cancelado, ao lado de um celular e uma xícara",
+  "reading": 3
+ },
+ {
+  "title": "O plano de saúde demora para marcar consulta ou exame. Qual é o prazo máximo?",
+  "slug": "plano-de-saude-demora-para-marcar-consulta-ou-exame-qual-e-o-prazo-maximo",
+  "area": "plano-de-saude",
+  "date": "2026-12-07",
+  "summary": "A ANS fixou prazos máximos para o plano de saúde marcar consulta, exame e cirurgia. Veja os prazos em dias úteis, quando eles valem e como reclamar.",
+  "cover": "img/plano-de-saude-demora-para-marcar-consulta-ou-exame-qual-e-o-prazo-maximo.webp",
+  "coverAlt": "Calendário de mesa com vários dias riscados em vermelho, celular com tela de agendamento desfocada e pedido médico sobre uma mesa escura",
+  "reading": 3
+ },
+ {
+  "title": "Cancelei o serviço e a fatura continua chegando. O que fazer?",
+  "slug": "cancelei-o-servico-e-a-fatura-continua-chegando-o-que-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Cancelamento que não vale e fatura que continua: o que o novo Decreto do SAC (13.135/2026) prevê sobre cancelamento imediato, suspensão em 48 horas e comprovante.",
+  "cover": "img/cancelei-o-servico-e-a-fatura-continua-chegando-o-que-fazer.webp",
+  "coverAlt": "Celular sobre mesa escura com uma tela de assinaturas desfocada e um botão desligado, e um cartão de crédito ao lado com uma luz vermelha de alerta",
+  "reading": 4
+ },
+ {
+  "title": "O produto estragou. Vale a garantia da loja ou a do fabricante?",
+  "slug": "o-produto-estragou-vale-a-garantia-da-loja-ou-a-do-fabricante",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Garantia legal e garantia do fabricante: o que o CDC diz sobre prazos de 30 e 90 dias, vício oculto, quem responde e os 30 dias para o conserto.",
+  "cover": "img/o-produto-estragou-vale-a-garantia-da-loja-ou-a-do-fabricante.webp",
+  "coverAlt": "Lavadora de roupas escura com a porta aberta no chão de uma cozinha à noite, e um manual de garantia fechado e uma nota fiscal sobre a bancada acima",
+  "reading": 3
+ },
+ {
   "title": "Cheguei à hospedagem no exterior e ela era diferente do anúncio. O que posso fazer?",
   "slug": "hospedagem-no-exterior-diferente-do-anuncio-o-que-fazer-e-quem-responde",
   "area": "patrimonio",
