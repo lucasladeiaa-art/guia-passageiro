@@ -1,5 +1,205 @@
 [
  {
+  "title": "O carro zero-quilômetro apresentou defeito grave. Quais são os caminhos e o que documentar?",
+  "slug": "veiculo-zero-quilometro-com-defeito-grave-caminhos-e-provas",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Defeito nos primeiros meses, idas repetidas à concessionária e nenhuma solução. O que o CDC prevê, quem responde e como organizar as ordens de serviço.",
+  "cover": "img/veiculo-zero-quilometro-com-defeito-grave-caminhos-e-provas.webp",
+  "coverAlt": "Carro preto novo em uma oficina de concessionária à noite, com o capô aberto, uma prancheta de ordem de serviço e a chave sobre o para-lama",
+  "reading": 2
+ },
+ {
+  "title": "Contratei móveis planejados e eles não foram entregues, ou saíram diferentes do projeto. O que fazer?",
+  "slug": "moveis-planejados-nao-entregues-ou-fora-do-projeto-o-que-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Projeto aprovado, valor antecipado e obra parada, ou resultado diferente do combinado. O que o orçamento deve conter, o que o CDC permite e como provar a diferença.",
+  "cover": "img/moveis-planejados-nao-entregues-ou-fora-do-projeto-o-que-fazer.webp",
+  "coverAlt": "Sala vazia à noite com painéis de madeira encostados na parede, nicho sem acabamento, projeto enrolado e trena no chão, sob um abajur aceso",
+  "reading": 2
+ },
+ {
+  "title": "Barraram minha bagagem de mão no embarque. A companhia pode exigir o despacho?",
+  "slug": "bagagem-de-mao-barrada-no-embarque-o-que-a-companhia-pode-exigir",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "A franquia mínima é de 10 quilos, mas dimensões, conteúdo e capacidade da aeronave também contam. O que diz a Resolução ANAC 400 e como registrar o problema.",
+  "cover": "img/bagagem-de-mao-barrada-no-embarque-o-que-a-companhia-pode-exigir.webp",
+  "coverAlt": "Mala de mão preta sozinha no saguão de embarque à noite, ao lado de um gabarito de medição, com um cartão de embarque sobre ela e o balcão do portão desfocado ao fundo",
+  "reading": 2
+ },
+ {
+  "title": "A reforma foi abandonada pelo prestador no meio da obra. O que a lei permite exigir?",
+  "slug": "reforma-ou-obra-abandonada-pelo-prestador-o-que-exigir",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Obra parada, valores adiantados e etapas pela metade. O que o Código Civil e o CDC dizem sobre a empreitada suspensa e como medir o que foi feito.",
+  "cover": "img/reforma-ou-obra-abandonada-pelo-prestador-o-que-exigir.webp",
+  "coverAlt": "Obra residencial abandonada à noite, com paredes de tijolo sem reboco, caixas de revestimento fechadas, ferramentas sobre um cavalete e uma prancheta com contrato sob uma lâmpada de obra",
+  "reading": 2
+ },
+ {
+  "title": "A companhia me passou para uma classe inferior à que comprei. O que fazer?",
+  "slug": "downgrade-de-classe-no-voo-o-que-fazer-e-o-que-pedir",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "Passagem de classe superior, assento em classe inferior. A Resolução 400 não trata do tema; o que o CDC permite exigir e como medir a diferença.",
+  "cover": "img/downgrade-de-classe-no-voo-o-que-fazer-e-o-que-pedir.webp",
+  "coverAlt": "Cabine de avião à noite vista do corredor, com poltronas amplas de classe superior vazias ao fundo e, em primeiro plano, um assento estreito de classe econômica com um cartão de embarque dobrado na mesa",
+  "reading": 2
+ },
+ {
+  "title": "A construtora atrasou a entrega do imóvel. O que a lei prevê e o que reunir?",
+  "slug": "construtora-atrasou-a-entrega-do-imovel-na-planta-o-que-a-lei-preve",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Prazo vencido, tolerância de 180 dias, indenização mensal e resolução do contrato. O que a Lei 4.591/1964 diz e quais documentos provam o atraso.",
+  "cover": "img/construtora-atrasou-a-entrega-do-imovel-na-planta-o-que-a-lei-preve.webp",
+  "coverAlt": "Edifício residencial ainda em estrutura de concreto e andaimes ao entardecer, com maquete do prédio, folha de calendário e caneta sobre uma mesa em primeiro plano",
+  "reading": 2
+ },
+ {
+  "title": "Surgiram defeitos graves no imóvel depois da entrega. Qual é o prazo e quem responde?",
+  "slug": "vicio-construtivo-no-imovel-prazo-de-garantia-e-quem-responde",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Trincas, infiltração e falhas de solidez depois da entrega. A garantia de cinco anos do Código Civil, os 180 dias para agir e os prazos do CDC.",
+  "cover": "img/vicio-construtivo-no-imovel-prazo-de-garantia-e-quem-responde.webp",
+  "coverAlt": "Canto de teto e parede com trinca diagonal e mancha de umidade, iluminados por uma lanterna, com medidor a laser e pasta de documentos sobre uma escada",
+  "reading": 2
+ },
+ {
+  "title": "Perdi o voo de ida e a companhia cancelou a volta. Isso é permitido?",
+  "slug": "no-show-na-ida-e-cancelamento-da-volta-o-que-diz-a-regra",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "O art. 19 da Resolução ANAC 400 permite cancelar o trecho de volta, com uma exceção. Como evitar a perda da volta e o que pedir quando ela já aconteceu.",
+  "cover": "img/no-show-na-ida-e-cancelamento-da-volta-o-que-diz-a-regra.webp",
+  "coverAlt": "Passagem impressa rasgada ao longo da dobra, com a metade da volta separada, ao lado de um celular apagado sobre um banco de aeroporto à noite, com luzes da pista desfocadas na janela",
+  "reading": 2
+ },
+ {
+  "title": "Preciso desfazer a compra de um imóvel na planta. O que pode ser devolvido?",
+  "slug": "distrato-de-imovel-na-planta-o-que-pode-ser-devolvido",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Distrato ou resolução do contrato: o que a Lei 13.786/2018 permite descontar, os prazos para a devolução e o direito de arrependimento de sete dias.",
+  "cover": "img/distrato-de-imovel-na-planta-o-que-pode-ser-devolvido.webp",
+  "coverAlt": "Mesa de estande de vendas à noite com maquete de torre residencial, contrato com caneta, chaves e pasta fechada, sob a luz de um abajur",
+  "reading": 2
+ },
+ {
+  "title": "Minhas milhas expiraram ou o programa mudou as regras. O que posso questionar?",
+  "slug": "milhas-e-programa-de-fidelidade-expiracao-e-mudanca-de-regras",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "Prazo de validade, alteração do regulamento e resgate recusado. O que o CDC permite questionar, o que conferir no regulamento e quais registros guardar.",
+  "cover": "img/milhas-e-programa-de-fidelidade-expiracao-e-mudanca-de-regras.webp",
+  "coverAlt": "Celular sobre mesa escura com formas azuis abstratas na tela, ao lado de um cartão de fidelidade desgastado, um avião em miniatura dourado e uma folha de calendário com dias riscados sob luz âmbar",
+  "reading": 2
+ },
+ {
+  "title": "Paguei o sinal na compra de um imóvel e o negócio não foi concluído. O que acontece com o valor?",
+  "slug": "sinal-pago-na-compra-de-imovel-e-negocio-desfeito-o-que-acontece",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Arras, sinal ou entrada: o que o Código Civil prevê quando o contrato não se cumpre, quem perde ou devolve o valor e quando cabe indenização suplementar.",
+  "cover": "img/sinal-pago-na-compra-de-imovel-e-negocio-desfeito-o-que-acontece.webp",
+  "coverAlt": "Sala de apartamento vazia ao anoitecer, com janela para a cidade, par de chaves e recibo sobre uma mesa de madeira, uma caixa de mudança fechada e um abajur aceso",
+  "reading": 2
+ },
+ {
+  "title": "O voo atrasou ou foi cancelado e a companhia não ofereceu alimentação nem hospedagem. O que fazer?",
+  "slug": "assistencia-material-no-aeroporto-alimentacao-hospedagem-e-transporte",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "Espera acima de 2 horas gera alimentação; acima de 4 horas e com pernoite, hospedagem e transporte. O que a Resolução 400 prevê, quando há reembolso e o que guardar.",
+  "cover": "img/assistencia-material-no-aeroporto-alimentacao-hospedagem-e-transporte.webp",
+  "coverAlt": "Saguão de aeroporto de madrugada, com fileiras de assentos vazios, mochila e casaco sobre um banco, uma bandeja de lanche com recibo ao lado e o painel de voos em azul ao fundo",
+  "reading": 2
+ },
+ {
+  "title": "O sistema de energia solar foi instalado, mas não gera o que foi prometido. O que verificar?",
+  "slug": "energia-solar-instalada-que-nao-gera-o-prometido-o-que-verificar",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Proposta com estimativa de geração, sistema instalado e conta de luz que não cai como o esperado. Como comparar a oferta com a entrega e o que o CDC permite exigir.",
+  "cover": "img/energia-solar-instalada-que-nao-gera-o-prometido-o-que-verificar.webp",
+  "coverAlt": "Painéis solares em um telhado ao crepúsculo, inversor na parede com luz indicadora fraca, medidor de energia ao lado e proposta impressa sobre o degrau de uma escada sob luz âmbar",
+  "reading": 2
+ },
+ {
+  "title": "Minha mala foi extraviada em voo internacional. Qual é o limite e quais são os prazos?",
+  "slug": "mala-extraviada-em-voo-internacional-limite-protesto-e-prazos",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "A Convenção de Montreal limita a indenização, exige protesto por escrito em prazos curtos e prevê declaração especial de valor. O que fazer ainda no aeroporto.",
+  "cover": "img/mala-extraviada-em-voo-internacional-limite-protesto-e-prazos.webp",
+  "coverAlt": "Esteira de bagagem parada em aeroporto internacional à noite, com uma etiqueta de bagagem, um formulário e um passaporte sobre a borda, e luzes âmbar desfocadas ao fundo",
+  "reading": 3
+ },
+ {
+  "title": "Paguei por uma cirurgia estética ou tratamento e o serviço não foi prestado como contratado. O que fazer?",
+  "slug": "cirurgia-estetica-ou-tratamento-pago-e-nao-prestado-o-que-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Procedimento cancelado, não realizado ou diferente do combinado. Os documentos, a responsabilidade da clínica e a do profissional, e o que o CDC prevê sobre a devolução.",
+  "cover": "img/cirurgia-estetica-ou-tratamento-pago-e-nao-prestado-o-que-fazer.webp",
+  "coverAlt": "Sala de procedimentos vazia à noite, com maca, foco cirúrgico apagado, prancheta com termo assinado e caneta sobre uma bandeja metálica",
+  "reading": 2
+ },
+ {
+  "title": "Quero viajar de avião com meu animal de estimação. A companhia pode recusar ou limitar?",
+  "slug": "pet-em-voo-o-que-a-companhia-pode-recusar-e-o-que-diz-a-anac",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "O transporte de pet é serviço facultativo, regulado pela Portaria ANAC 17.476/2025. O que a empresa deve informar antes da venda, quando pode negar e o que fazer se o animal sofrer dano.",
+  "cover": "img/pet-em-voo-o-que-a-companhia-pode-recusar-e-o-que-diz-a-anac.webp",
+  "coverAlt": "Caixa de transporte de pet em tecido no chão de um portão de embarque à noite, com a silhueta de um cão atrás da tela, ao lado de uma pasta de documentos e janelas azuis desfocadas",
+  "reading": 3
+ },
+ {
+  "title": "O curso ou a pós-graduação de alto valor foi cancelado ou não entregou o contratado. O que fazer?",
+  "slug": "curso-ou-pos-graduacao-de-alto-valor-cancelado-o-que-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Turma cancelada, grade alterada ou curso diferente da oferta. O que o CDC permite exigir, o arrependimento nas contratações a distância e o que guardar.",
+  "cover": "img/curso-ou-pos-graduacao-de-alto-valor-cancelado-o-que-fazer.webp",
+  "coverAlt": "Auditório universitário vazio à noite, com notebook aberto de tela apagada, folhas de contrato e caneta sobre a bancada e uma luz única sobre o púlpito",
+  "reading": 2
+ },
+ {
+  "title": "Meu voo foi cancelado por mau tempo. A companhia ainda me deve alguma coisa?",
+  "slug": "voo-cancelado-por-mau-tempo-o-que-a-companhia-ainda-deve",
+  "area": "passageiro",
+  "date": "2026-12-07",
+  "summary": "Condições meteorológicas podem afastar a responsabilidade por danos, mas não a assistência material, o reembolso nem a reacomodação. O que dizem o CBA e a Resolução 400.",
+  "cover": "img/voo-cancelado-por-mau-tempo-o-que-a-companhia-ainda-deve.webp",
+  "coverAlt": "Pátio de aeroporto molhado à noite visto pela janela do terminal, com um avião parado, nuvens de tempestade roxas, um relâmpago distante e, no parapeito, um cartão de embarque e um copo de café em luz âmbar",
+  "reading": 2
+ },
+ {
+  "title": "Fui vítima de golpe em uma transferência de alto valor. O banco responde?",
+  "slug": "golpe-ou-falha-em-pagamento-de-alto-valor-o-banco-responde",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Fraude, falsa central, invasão de conta ou falha no pagamento. A Súmula 479 do STJ, a decisão de 2026 que limita seu alcance e o que fazer nas primeiras horas.",
+  "cover": "img/golpe-ou-falha-em-pagamento-de-alto-valor-o-banco-responde.webp",
+  "coverAlt": "Celular sobre uma mesa escura com tela azulada de formas abstratas, cartão bancário e extrato impresso dobrado sob a luz de um abajur âmbar",
+  "reading": 2
+ },
+ {
+  "title": "A agência cancelou o pacote de viagem internacional que paguei. Quem responde?",
+  "slug": "pacote-de-viagem-internacional-cancelado-pela-agencia-quem-responde",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Hotel, passagem e passeios contratados por uma agência. O que o CDC e a Lei do Turismo dizem sobre o dever da agência, a restituição e a responsabilidade de quem integra a cadeia.",
+  "cover": "img/pacote-de-viagem-internacional-cancelado-pela-agencia-quem-responde.webp",
+  "coverAlt": "Mesa de agência de viagens à noite com globo, dois passaportes, vouchers de hotel e roteiro impressos, notebook de tela apagada e abajur de latão em luz âmbar",
+  "reading": 2
+ },
+ {
   "title": "A viagem internacional foi comprometida. Quais despesas documentar e quem responde?",
   "slug": "viagem-internacional-comprometida-despesas-e-responsabilidade",
   "area": "patrimonio",
