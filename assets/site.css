@@ -304,3 +304,26 @@ body .gp-bridge a { display: inline; padding: 0; color: #fff; font-weight: 600; 
 .gp .post-body .resposta-direta { margin: 0 auto 1.8rem; padding: 1.1rem 1.25rem 1.2rem; border-left: 3px solid var(--sky); border-radius: 0 14px 14px 0; background: var(--sky-soft); }
 .gp .post-body .resposta-direta .resposta-direta-rotulo { margin: 0 0 .45rem; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; line-height: 1.3; color: var(--muted); }
 .gp .post-body .resposta-direta .resposta-direta-texto { margin: 0; font-size: 1.2rem; line-height: 1.6; color: var(--ink); }
+
+/* Nome "Guia do Consumidor" inteiro no cabeçalho em telas estreitas */
+@media (max-width: 430px) {
+  .gp-header .gp-brand-text { flex: none; }
+  .gp-header .gp-brand-name { font-size: .92rem; }
+}
+@media (max-width: 374px) {
+  .gp-header .gp-header-inner { padding-inline: .6rem; gap: .35rem; }
+  .gp-header .gp-brand { gap: .35rem; }
+  .gp-header .gp-brand-mark { width: 1.6rem; height: 1.6rem; }
+  .gp-header .gp-brand-name { font-size: .8rem; }
+  .gp-header .gp-btn-head { padding-inline: .6rem; }
+  .gp-header .gp-menu-btn { width: 2.35rem; height: 2.35rem; }
+}
+
+/* No aeroporto agora: a escala de letra é 12,5% maior; em telas estreitas o botão do topo sai e o contato fica no menu */
+@media (max-width: 430px) {
+  body.sala-passageiro .gp-header .gp-btn-head { display: none; }
+  body.sala-passageiro .gp-header .gp-brand-name { font-size: .98rem; }
+}
+@media (max-width: 340px) {
+  body.sala-passageiro .gp-header .gp-brand-meta { display: none; }
+}

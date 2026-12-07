@@ -1,4 +1,4 @@
-# Guia do Passageiro e do Consumidor · Lucas Brito Ladeia, advogado
+# Guia do Consumidor · Lucas Brito Ladeia, advogado
 
 > Guia de informação jurídica de Lucas Brito Ladeia, advogado (OAB/MA 16.091), de Imperatriz/MA, sobre voo cancelado ou atrasado, bagagem, reembolso de passagem, plano de saúde, contas e cadastro, e contratações de valor que deram errado. Cada artigo abre com a resposta direta à pergunta do título e cita a norma aplicada, como a Resolução ANAC 400/2016, o Código de Defesa do Consumidor e o Código Civil. Idioma: português do Brasil.
 
@@ -14,7 +14,7 @@ Conteúdo informativo, de caráter geral: não substitui consulta com advogado, 
 
 ## Páginas principais
 
-- [Início](https://consumidor.lucasladeia.com.br/): vitrines por tipo de compra: viagem, compras online, equipamento profissional, imóvel e condomínio, carro e produtos caros, plano de saúde, banco, cartão e Pix, energia solar e contas, escola, cursos e eventos.
+- [Início](https://consumidor.lucasladeia.com.br/): voo cancelado, atraso, overbooking, mala extraviada e reembolso, com o que dizem a ANAC e o CDC.
 - [Viagem](https://consumidor.lucasladeia.com.br/viagem/): voo cancelado, atraso, overbooking, mala extraviada e reembolso, com o que dizem a ANAC e o CDC.
 - [No aeroporto](https://consumidor.lucasladeia.com.br/no-aeroporto/): cancelamento, atraso, overbooking e bagagem, o que fazer no aeroporto e o que guardar como prova.
 - [Patrimônio](https://consumidor.lucasladeia.com.br/patrimonio/): quando uma quantia expressiva foi paga e a entrega falhou, em imóvel, obra, veículo, equipamento, viagem, curso ou pagamento.

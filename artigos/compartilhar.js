@@ -44,7 +44,7 @@
     var T = GUIA ? {
       bg: '#0B0D1C', ink: '#EEF0FF', muted: '#A3A9CF', accent: '#F5C977',
       glow1: 'rgba(141,184,255,.22)', glow2: 'rgba(245,201,119,.10)', line: 'rgba(160,170,255,.30)',
-      marca: 'Guia do Passageiro', dominio: 'consumidor.lucasladeia.com.br', kickerFont: 'ui-monospace, Menlo, monospace',
+      marca: 'Guia do Consumidor', dominio: 'consumidor.lucasladeia.com.br', kickerFont: 'ui-monospace, Menlo, monospace',
       logo: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="#F5C977" stroke-width="2"/><path d="M9 25c6-1 12-5 18-14" fill="none" stroke="#F5C977" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 3.2"/><path fill="#F5C977" d="M27.6 9.2l3.6-1.1-1.1 3.6-2.2 1.2 1.4 5.2-1.5 1-2.6-4.3-2.6 1.5.3 1.9-1 .7-1.1-2.5-2.5-1.1.7-1 1.9.3 1.5-2.6-4.3-2.6 1-1.5 5.2 1.4z"/><circle cx="9" cy="25" r="2" fill="#F5C977"/></svg>'
     } : {
       bg: '#160F0B', ink: '#F6EFE3', muted: 'rgba(246,239,227,.70)', accent: '#E7D5B5',
@@ -171,7 +171,6 @@
           '<button type="button" class="cmp-btn" data-acao="copiar">' + IC_COPY + '<span>Copiar link</span></button>' +
         '</div>' +
         '<div class="cmp-mais">' +
-          '<a data-rede="email" href="mailto:?subject=' + encodeURIComponent(titulo) + '&body=' + encodeURIComponent(titulo + '\n' + canon) + '">E-mail</a>' +
           '<a data-rede="facebook" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(canon) + '">Facebook</a>' +
           '<a data-rede="telegram" target="_blank" rel="noopener" href="https://t.me/share/url?url=' + encodeURIComponent(canon) + '&text=' + encodeURIComponent(titulo) + '">Telegram</a>' +
         '</div>' +
