@@ -1,0 +1,47 @@
+/* Painel de informações: sinalização de aeroporto, situações e artigos */
+.pi { padding: 2.2rem 0 2.6rem; background: linear-gradient(180deg, #070915, #0A0C1A); }
+.pi-board { background: #0B0E1C; border: 1px solid rgba(245,201,119,.35); border-radius: 18px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+.pi-head { padding: 1.3rem 1.1rem 1.1rem; border-bottom: 1px solid rgba(255,255,255,.08); background: linear-gradient(180deg, #121634, #0B0E1C); }
+.pi-kicker { display: flex; align-items: center; gap: .5rem; margin: 0 0 .45rem; font: 700 .82rem/1 var(--mono, monospace); letter-spacing: .16em; text-transform: uppercase; color: #F5C977; }
+.pi-kicker svg { width: 1.25rem; height: 1.25rem; }
+.pi-head h2 { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.9rem, 7.5vw, 2.8rem); line-height: 1.1; color: #fff; }
+.pi-sub { margin: .55rem 0 0; font-size: 1.12rem; line-height: 1.45; color: #D6DAF5; }
+.pi-cols { display: flex; justify-content: space-between; padding: .55rem 1.1rem; font: 600 .72rem/1 var(--mono, monospace); letter-spacing: .14em; text-transform: uppercase; color: #A3A9CF; border-bottom: 1px solid rgba(255,255,255,.06); }
+.pi-rows { list-style: none; margin: 0; padding: 0; }
+.pi-row + .pi-row { border-top: 1px solid rgba(255,255,255,.08); }
+.pi-sum { display: grid; grid-template-columns: 3.4rem 1fr 2.9rem; align-items: center; gap: .85rem; min-height: 5.6rem; padding: .9rem .9rem .9rem 1rem; cursor: pointer; list-style: none; color: #fff; }
+.pi-sum::-webkit-details-marker { display: none; }
+.pi-sum:hover { background: rgba(255,255,255,.035); }
+.pi-sum:focus-visible { outline: 3px solid #F5C977; outline-offset: -3px; }
+.pi-sign { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; border-radius: 12px; background: #F2C14E; color: #0B0E1C; box-shadow: inset 0 0 0 2px rgba(0,0,0,.12); }
+.pi-ico { width: 2rem; height: 2rem; }
+.pi-txt { display: flex; flex-direction: column; gap: .3rem; min-width: 0; }
+.pi-area { display: flex; align-items: baseline; gap: .5rem; font: 700 .8rem/1.2 var(--mono, monospace); letter-spacing: .1em; text-transform: uppercase; color: #F5C977; }
+.pi-num { color: #A3A9CF; }
+.pi-q { font-family: var(--font-display); font-weight: 500; font-size: 1.32rem; line-height: 1.22; color: #fff; }
+.pi-go { display: grid; place-items: center; width: 2.9rem; height: 2.9rem; border-radius: 999px; border: 2px solid rgba(245,201,119,.7); color: #F5C977; transition: transform .25s; }
+.pi-go svg { width: 1.4rem; height: 1.4rem; }
+.pi-det[open] .pi-go { transform: rotate(180deg); background: #F5C977; color: #0B0E1C; }
+.pi-det[open] > .pi-sum { background: rgba(245,201,119,.06); }
+.pi-body { padding: .2rem .9rem 1.1rem 1rem; }
+.pi-count { margin: .3rem 0 .6rem; font: 600 .8rem/1 var(--mono, monospace); letter-spacing: .1em; text-transform: uppercase; color: #A3A9CF; }
+.pi-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.pi-list a { display: flex; flex-direction: column; gap: .25rem; padding: .85rem 1rem; border-radius: 12px; background: #121634; border: 1px solid rgba(255,255,255,.08); color: #EEF0FF; text-decoration: none; font-size: 1.12rem; line-height: 1.35; font-weight: 600; }
+.pi-list a:hover, .pi-list a:focus-visible { border-color: #F5C977; }
+.pi-list small { font-size: .85rem; font-weight: 500; color: #A3A9CF; }
+.pi-oab { margin: 0; padding: .95rem 1.1rem 1.1rem; border-top: 1px solid rgba(255,255,255,.08); font-size: .98rem; line-height: 1.5; color: #CDD1EE; }
+@media (max-width: 360px) {
+  .pi-sum { grid-template-columns: 2.9rem 1fr 2.5rem; gap: .65rem; padding-inline: .7rem; }
+  .pi-sign { width: 2.9rem; height: 2.9rem; }
+  .pi-ico { width: 1.7rem; height: 1.7rem; }
+  .pi-q { font-size: 1.2rem; }
+  .pi-go { width: 2.5rem; height: 2.5rem; }
+}
+@media (min-width: 760px) {
+  .pi-q { font-size: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) { .pi-go { transition: none; } }
+.pi-hero-cta { margin: 1.1rem 0 0; }
+.pi-hero-btn { display: inline-flex; align-items: center; gap: .6rem; min-height: 3.4rem; padding: .8rem 1.4rem; border-radius: 999px; background: #F2C14E; color: #0B0E1C; font-weight: 700; font-size: 1.12rem; text-decoration: none; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.pi-hero-btn svg { width: 1.3rem; height: 1.3rem; }
+.pi-hero-btn:hover, .pi-hero-btn:focus-visible { background: #FFD978; }

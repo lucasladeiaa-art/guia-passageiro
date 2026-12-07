@@ -14,7 +14,7 @@ Conteúdo informativo, de caráter geral: não substitui consulta com advogado, 
 
 ## Páginas principais
 
-- [Início](https://consumidor.lucasladeia.com.br/): voo cancelado, atraso, overbooking, mala extraviada e reembolso, com o que dizem a ANAC e o CDC.
+- [Início](https://consumidor.lucasladeia.com.br/): painel de informações por situação de consumo (voo e bagagem, compra online que não chegou, equipamento de trabalho, imóvel e condomínio, carro com defeito, plano de saúde, banco, cartão e Pix, energia solar e contas, escola, cursos e eventos), com o painel de partidas dos artigos de voo logo abaixo.
 - [Viagem](https://consumidor.lucasladeia.com.br/viagem/): voo cancelado, atraso, overbooking, mala extraviada e reembolso, com o que dizem a ANAC e o CDC.
 - [No aeroporto](https://consumidor.lucasladeia.com.br/no-aeroporto/): cancelamento, atraso, overbooking e bagagem, o que fazer no aeroporto e o que guardar como prova.
 - [Patrimônio](https://consumidor.lucasladeia.com.br/patrimonio/): quando uma quantia expressiva foi paga e a entrega falhou, em imóvel, obra, veículo, equipamento, viagem, curso ou pagamento.
