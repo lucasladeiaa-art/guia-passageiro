@@ -292,3 +292,10 @@ body .gp-bridge a { display: inline; padding: 0; color: #fff; font-weight: 600; 
   .gp header, .gp footer, .gp .post-cover, .gp .post-head, .gp .faq, .gp .loop-leitura, .gp .assinatura, .gp .nota, .gp .cartao-aviso, .gp .cartao-acoes, .gp .post-body > :not(.cartao) { display: none !important; }
   .gp .cartao { box-shadow: none; border-color: #000; max-width: none; }
 }
+
+/* Botão de conversa no cabeçalho (todas as páginas do Guia) */
+.gp-btn-head { margin-left: auto; min-height: 2.6rem; padding: .5rem 1.05rem; font-size: .95rem; white-space: nowrap; }
+.gp-btn-head .gp-lbl-sm { display: none; }
+.gp-header-inner .gp-menu-btn { flex: none; }
+@media (min-width: 900px) { .gp-btn-head { margin-left: .5rem; } }
+@media (max-width: 560px) { .gp-header-inner { gap: .5rem; } .gp-btn-head .gp-lbl-lg { display: none; } .gp-btn-head .gp-lbl-sm { display: inline; } .gp-btn-head { padding: .45rem .85rem; } .gp-brand { gap: .45rem; } .gp-brand-mark { width: 1.8rem; height: 1.8rem; } .gp-brand-name { font-size: .98rem; } }
