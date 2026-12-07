@@ -134,7 +134,7 @@
       if (q) out = SITS.filter(function (s) { return norm(s.titulo + ' ' + s.busca + ' ' + s.status).indexOf(q) >= 0; });
       else out = SITS.slice(0, 6);
       list.innerHTML = out.map(function (s, i) { return '<li><a href="' + esc(s.href) + '" data-id="' + esc(s.id) + '" role="option" id="tpOpt' + i + '">' + esc(s.titulo) + '<small>' + esc(s.status) + '</small></a></li>'; }).join('') ||
-        '<li><a href="artigos/" role="option">Ver todos os artigos<small>Biblioteca</small></a></li>';
+        '<li><a href="' + (document.body.getAttribute('data-base') || '') + 'artigos/" role="option">Ver todos os artigos<small>Biblioteca</small></a></li>';
       list.hidden = false; input.setAttribute('aria-expanded', 'true'); sel = -1;
     }
     function close() { list.hidden = true; input.setAttribute('aria-expanded', 'false'); }

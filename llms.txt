@@ -14,7 +14,8 @@ Conteúdo informativo, de caráter geral: não substitui consulta com advogado, 
 
 ## Páginas principais
 
-- [Início](https://consumidor.lucasladeia.com.br/): voo cancelado, atraso, overbooking, mala extraviada e reembolso, com o que dizem a ANAC e o CDC.
+- [Início](https://consumidor.lucasladeia.com.br/): vitrines por tipo de compra: viagem, compras online, equipamento profissional, imóvel e condomínio, carro e produtos caros, plano de saúde, banco, cartão e Pix, energia solar e contas, escola, cursos e eventos.
+- [Viagem](https://consumidor.lucasladeia.com.br/viagem/): voo cancelado, atraso, overbooking, mala extraviada e reembolso, com o que dizem a ANAC e o CDC.
 - [No aeroporto](https://consumidor.lucasladeia.com.br/no-aeroporto/): cancelamento, atraso, overbooking e bagagem, o que fazer no aeroporto e o que guardar como prova.
 - [Patrimônio](https://consumidor.lucasladeia.com.br/patrimonio/): quando uma quantia expressiva foi paga e a entrega falhou, em imóvel, obra, veículo, equipamento, viagem, curso ou pagamento.
 - [Plano de saúde, contas e cadastro](https://consumidor.lucasladeia.com.br/saude-contas-e-cadastro/): negativa de plano de saúde, medicamento de alto custo, nome em cadastro de inadimplentes e fatura não reconhecida.
@@ -59,6 +60,9 @@ Conteúdo informativo, de caráter geral: não substitui consulta com advogado, 
 
 ## Artigos · Patrimônio
 
+- [Comprei um equipamento caro pela internet e não chegou. O que fazer?](https://consumidor.lucasladeia.com.br/artigos/comprei-um-equipamento-caro-pela-internet-e-nao-chegou-o-que-fazer.html): Comprou ultrassom ou máquina para o consultório pela internet e não recebeu? Veja quando o CDC vale para quem compra para trabalhar, o que exigir e o que guardar.
+- [Financiei a energia solar e a empresa não instalou. Tenho de continuar pagando o banco?](https://consumidor.lucasladeia.com.br/artigos/financiei-a-energia-solar-e-a-empresa-nao-instalou-tenho-de-continuar-pagando-o-banco.html): Financiou os painéis e a empresa não instalou ou sumiu? O art. 54-F do CDC liga o financiamento à venda em certos casos. Veja quando e o que pedir.
+- [O condomínio foi entregue sem a área de lazer prometida. O que fazer?](https://consumidor.lucasladeia.com.br/artigos/o-condominio-foi-entregue-sem-a-area-de-lazer-prometida-o-que-fazer.html): Piscina, academia ou espaço gourmet do anúncio que não foram entregues: o folder integra o contrato, quem responde e o que os compradores podem exigir.
 - [A escola pode reter documentos ou barrar meu filho por mensalidade atrasada?](https://consumidor.lucasladeia.com.br/artigos/a-escola-pode-reter-documentos-ou-barrar-meu-filho-por-mensalidade-atrasada.html): A Lei 9.870/1999 proíbe suspender provas, reter documentos escolares e aplicar penalidades pedagógicas por inadimplência. Veja o que a escola pode e não pode fazer.
 - [A loja cancelou meu pedido dizendo que o preço estava errado. Posso exigir o valor anunciado?](https://consumidor.lucasladeia.com.br/artigos/a-loja-cancelou-meu-pedido-por-erro-de-preco-posso-exigir-o-valor-anunciado.html): Pedido cancelado por erro de preço: o que o CDC diz sobre a oferta que obriga o fornecedor, o que muda se o erro era evidente e quais provas guardar.
 - [Atrasei as parcelas do financiamento do imóvel. Posso perder a casa?](https://consumidor.lucasladeia.com.br/artigos/atrasei-as-parcelas-do-financiamento-do-imovel-posso-perder-a-casa.html)
@@ -97,6 +101,9 @@ Conteúdo informativo, de caráter geral: não substitui consulta com advogado, 
 
 ## Artigos · Plano de saúde, contas e cadastro
 
+- [Caí num golpe e fiz um Pix alto. Consigo o dinheiro de volta?](https://consumidor.lucasladeia.com.br/artigos/cai-num-golpe-e-fiz-um-pix-alto-consigo-o-dinheiro-de-volta.html): Como funciona o Mecanismo Especial de Devolução (MED) do Pix: prazo de 80 dias, o que entra, o que fica de fora e o que fazer nas primeiras horas.
+- [Apareceu um empréstimo no meu nome que eu não fiz. O que fazer?](https://consumidor.lucasladeia.com.br/artigos/apareceu-um-emprestimo-no-meu-nome-que-eu-nao-fiz-o-que-fazer.html): Empréstimo ou consignado que você não contratou: como conferir o que há no seu CPF, o que o CDC diz sobre desconto indevido e o que fazer primeiro.
+- [O plano de saúde negou a prótese ou o material da minha cirurgia. Pode?](https://consumidor.lucasladeia.com.br/artigos/o-plano-de-saude-negou-a-protese-ou-o-material-da-minha-cirurgia-pode.html): Prótese, órtese ou material ligado ao ato cirúrgico: o que a Lei 9.656/1998 diz sobre cobertura, a diferença para o material fora da cirurgia e o que pedir.
 - [Minha fatura de energia ou telefonia veio com um valor que eu não reconheço. O que faço?](https://consumidor.lucasladeia.com.br/artigos/fatura-de-energia-ou-telefonia-com-valor-que-nao-reconheco.html): Fatura de energia ou telefonia com valor que você não reconhece: como conferir, contestar por escrito, onde reclamar e como guardar o protocolo do caso.
 - [Fui atendido fora da rede do meu plano de saúde. Tenho direito a reembolso?](https://consumidor.lucasladeia.com.br/artigos/fui-atendido-fora-da-rede-do-plano-de-saude-tenho-direito-a-reembolso.html): Reembolso do plano de saúde em urgência e emergência fora da rede credenciada: o que diz a Lei 9.656, o prazo de 30 dias e como pedir.
 - [Meu nome foi negativado por uma dívida que eu não reconheço. O que faço?](https://consumidor.lucasladeia.com.br/artigos/meu-nome-foi-incluido-em-cadastro-por-divida-que-nao-reconheco.html): Nome negativado por dívida que você não reconhece: o que a lei exige do cadastro de inadimplentes, a ressalva da Súmula 385 e o que pedir por escrito.

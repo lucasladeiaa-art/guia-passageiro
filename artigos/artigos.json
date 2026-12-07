@@ -1,5 +1,65 @@
 [
  {
+  "title": "Comprei um equipamento caro pela internet e não chegou. O que fazer?",
+  "slug": "comprei-um-equipamento-caro-pela-internet-e-nao-chegou-o-que-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Comprou ultrassom ou máquina para o consultório pela internet e não recebeu? Veja quando o CDC vale para quem compra para trabalhar, o que exigir e o que guardar.",
+  "cover": "img/comprei-um-equipamento-caro-pela-internet-e-nao-chegou-o-que-fazer.webp",
+  "coverAlt": "Consultório à noite com notebook aberto em uma página de pedido, nota fiscal sobre a mesa e, no balcão, o espaço marcado com fita onde o aparelho deveria estar",
+  "reading": 3
+ },
+ {
+  "title": "Financiei a energia solar e a empresa não instalou. Tenho de continuar pagando o banco?",
+  "slug": "financiei-a-energia-solar-e-a-empresa-nao-instalou-tenho-de-continuar-pagando-o-banco",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Financiou os painéis e a empresa não instalou ou sumiu? O art. 54-F do CDC liga o financiamento à venda em certos casos. Veja quando e o que pedir.",
+  "cover": "img/financiei-a-energia-solar-e-a-empresa-nao-instalou-tenho-de-continuar-pagando-o-banco.webp",
+  "coverAlt": "Telhado ao anoitecer com os trilhos de alumínio instalados e nenhum painel solar, uma pasta de contrato e um celular sobre o parapeito, a cidade iluminada ao fundo",
+  "reading": 3
+ },
+ {
+  "title": "Caí num golpe e fiz um Pix alto. Consigo o dinheiro de volta?",
+  "slug": "cai-num-golpe-e-fiz-um-pix-alto-consigo-o-dinheiro-de-volta",
+  "area": "bancos",
+  "date": "2026-12-07",
+  "summary": "Como funciona o Mecanismo Especial de Devolução (MED) do Pix: prazo de 80 dias, o que entra, o que fica de fora e o que fazer nas primeiras horas.",
+  "cover": "img/cai-num-golpe-e-fiz-um-pix-alto-consigo-o-dinheiro-de-volta.webp",
+  "coverAlt": "Mão segurando um celular com a tela de confirmação de pagamento acesa, em uma mesa escura com chaves de carro e um copo de café",
+  "reading": 3
+ },
+ {
+  "title": "Apareceu um empréstimo no meu nome que eu não fiz. O que fazer?",
+  "slug": "apareceu-um-emprestimo-no-meu-nome-que-eu-nao-fiz-o-que-fazer",
+  "area": "bancos",
+  "date": "2026-12-07",
+  "summary": "Empréstimo ou consignado que você não contratou: como conferir o que há no seu CPF, o que o CDC diz sobre desconto indevido e o que fazer primeiro.",
+  "cover": "img/apareceu-um-emprestimo-no-meu-nome-que-eu-nao-fiz-o-que-fazer.webp",
+  "coverAlt": "Extrato bancário impresso com uma linha destacada em amarelo, óculos de leitura sobre o papel, celular e caneta em uma mesa de cozinha à noite",
+  "reading": 3
+ },
+ {
+  "title": "O condomínio foi entregue sem a área de lazer prometida. O que fazer?",
+  "slug": "o-condominio-foi-entregue-sem-a-area-de-lazer-prometida-o-que-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-07",
+  "summary": "Piscina, academia ou espaço gourmet do anúncio que não foram entregues: o folder integra o contrato, quem responde e o que os compradores podem exigir.",
+  "cover": "img/o-condominio-foi-entregue-sem-a-area-de-lazer-prometida-o-que-fazer.webp",
+  "coverAlt": "Piscina de condomínio de alto padrão sem água e com ferragens expostas ao anoitecer, torres iluminadas ao fundo e um folder aberto mostrando a piscina pronta",
+  "reading": 3
+ },
+ {
+  "title": "O plano de saúde negou a prótese ou o material da minha cirurgia. Pode?",
+  "slug": "o-plano-de-saude-negou-a-protese-ou-o-material-da-minha-cirurgia-pode",
+  "area": "plano-de-saude",
+  "date": "2026-12-07",
+  "summary": "Prótese, órtese ou material ligado ao ato cirúrgico: o que a Lei 9.656/1998 diz sobre cobertura, a diferença para o material fora da cirurgia e o que pedir.",
+  "cover": "img/o-plano-de-saude-negou-a-protese-ou-o-material-da-minha-cirurgia-pode.webp",
+  "coverAlt": "Corredor de hospital à noite com um carrinho de aço, uma caixa transparente de material cirúrgico ortopédico e uma prancheta com um pedido médico",
+  "reading": 3
+ },
+ {
   "title": "Quero remarcar minha passagem aérea. Quanto pago de multa e de diferença?",
   "slug": "quero-remarcar-minha-passagem-aerea-quanto-pago-de-multa-e-de-diferenca",
   "area": "passageiro",
