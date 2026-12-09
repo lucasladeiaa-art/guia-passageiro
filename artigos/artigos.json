@@ -1,5 +1,95 @@
 [
  {
+  "title": "Comprei um carro usado na loja e apareceu defeito. A loja tem de consertar?",
+  "slug": "comprei-um-carro-usado-na-loja-e-apareceu-defeito-a-loja-tem-de-consertar",
+  "area": "patrimonio",
+  "date": "2026-12-09",
+  "summary": "O carro seminovo comprado em loja ou concessionária apresentou defeito? Veja quando o CDC se aplica, os prazos para reclamar e o que guardar desde o primeiro dia.",
+  "cover": "img/comprei-um-carro-usado-na-loja-e-apareceu-defeito-a-loja-tem-de-consertar.webp",
+  "coverAlt": "Carro prata usado com o capô aberto em um pátio de revenda à noite, com uma poça de óleo embaixo do motor e a mão do comprador segurando a chave e o recibo",
+  "reading": 4
+ },
+ {
+  "title": "Meu carro está parado na concessionária esperando peça há mais de 30 dias. O que posso exigir?",
+  "slug": "meu-carro-esta-parado-na-concessionaria-esperando-peca-ha-mais-de-30-dias-o-que-posso-exigir",
+  "area": "patrimonio",
+  "date": "2026-12-09",
+  "summary": "O carro na garantia está parado na concessionária porque a peça não chega? Veja o que o CDC diz sobre o prazo de 30 dias, a falta de peças e o que registrar.",
+  "cover": "img/meu-carro-esta-parado-na-concessionaria-esperando-peca-ha-mais-de-30-dias-o-que-posso-exigir.webp",
+  "coverAlt": "Carro suspenso no elevador de uma oficina de concessionária à noite, sem uma das rodas, com a prateleira de peças vazia e um calendário com vários dias riscados na parede",
+  "reading": 3
+ },
+ {
+  "title": "A oficina passou do orçamento ou o conserto não resolveu. O que posso fazer?",
+  "slug": "a-oficina-passou-do-orcamento-ou-o-conserto-nao-resolveu-o-que-posso-fazer",
+  "area": "patrimonio",
+  "date": "2026-12-09",
+  "summary": "O valor final ficou acima do orçamento aprovado ou o defeito voltou depois do conserto? Veja o que o CDC diz sobre orçamento, peças e refazer o serviço.",
+  "cover": "img/a-oficina-passou-do-orcamento-ou-o-conserto-nao-resolveu-o-que-posso-fazer.webp",
+  "coverAlt": "Balcão de oficina mecânica ao anoitecer com dois papéis de orçamento lado a lado sob uma luminária, chave do carro e pano sujo de graxa, com um carro de capô aberto ao fundo",
+  "reading": 3
+ },
+ {
+  "title": "Meu aparelho está na assistência técnica há mais de 30 dias. O que posso exigir?",
+  "slug": "meu-aparelho-esta-na-assistencia-tecnica-ha-mais-de-30-dias-o-que-posso-exigir",
+  "area": "patrimonio",
+  "date": "2026-12-09",
+  "summary": "Celular, notebook ou equipamento na garantia parado na assistência técnica? Veja o que o CDC permite exigir depois de 30 dias e quem responde pelo defeito.",
+  "cover": "img/meu-aparelho-esta-na-assistencia-tecnica-ha-mais-de-30-dias-o-que-posso-exigir.webp",
+  "coverAlt": "Balcão de assistência técnica à noite com um notebook aberto e desmontado, um celular com etiqueta de conserto e uma ordem de serviço datada sobre a bancada",
+  "reading": 3
+ },
+ {
+  "title": "O equipamento do meu trabalho deu defeito e fiquei sem trabalhar. Posso pedir o que deixei de ganhar?",
+  "slug": "o-equipamento-do-meu-trabalho-deu-defeito-e-fiquei-sem-trabalhar-posso-pedir-o-que-deixei-de-ganhar",
+  "area": "patrimonio",
+  "date": "2026-12-09",
+  "summary": "Câmera, máquina, notebook ou aparelho de consultório parado por defeito ou atraso na entrega? Veja o que é lucro cessante, o que precisa ser provado e o que guardar.",
+  "cover": "img/o-equipamento-do-meu-trabalho-deu-defeito-e-fiquei-sem-trabalhar-posso-pedir-o-que-deixei-de-ganhar.webp",
+  "coverAlt": "Estúdio fotográfico à noite com câmera e lentes desmontadas sobre a mesa, agenda de trabalho aberta e um homem sentado ao fundo de cabeça baixa",
+  "reading": 3
+ },
+ {
+  "title": "A escola ou a faculdade aumentou a mensalidade no meio do ano. Isso é permitido?",
+  "slug": "a-escola-ou-a-faculdade-aumentou-a-mensalidade-no-meio-do-ano-isso-e-permitido",
+  "area": "patrimonio",
+  "date": "2026-12-09",
+  "summary": "A mensalidade da escola ou da faculdade subiu antes de completar um ano? Veja o que a Lei 9.870/1999 diz sobre o valor anual, o reajuste e a lista de material.",
+  "cover": "img/a-escola-ou-a-faculdade-aumentou-a-mensalidade-no-meio-do-ano-isso-e-permitido.webp",
+  "coverAlt": "Mãos de um pai sobre papéis de pagamento escolar em uma mesa de cozinha à noite, ao lado de uma mochila infantil, uma calculadora e uma luminária",
+  "reading": 3
+ },
+ {
+  "title": "Desisti da matrícula antes de as aulas começarem. A escola pode ficar com todo o valor?",
+  "slug": "desisti-da-matricula-antes-de-as-aulas-comecarem-a-escola-pode-ficar-com-todo-o-valor",
+  "area": "patrimonio",
+  "date": "2026-12-09",
+  "summary": "Pagou matrícula ou parcelas de escola, faculdade ou curso e desistiu antes do início? Veja o que o CDC diz sobre retenção de valores e o que pedir de volta.",
+  "cover": "img/desisti-da-matricula-antes-de-as-aulas-comecarem-a-escola-pode-ficar-com-todo-o-valor.webp",
+  "coverAlt": "Sala de aula vazia ao anoitecer antes do início do ano letivo, com uma ficha de matrícula assinada, um recibo e cadernos novos sobre a mesa da frente",
+  "reading": 3
+ },
+ {
+  "title": "A distribuidora cortou minha luz. Quando o corte é proibido?",
+  "slug": "a-distribuidora-cortou-minha-luz-quando-o-corte-e-proibido",
+  "area": "contas",
+  "date": "2026-12-09",
+  "summary": "Luz cortada por conta atrasada? Veja o que a Resolução ANEEL 1.000/2021 diz sobre aviso prévio, dias e horários proibidos e conta vencida há mais de 90 dias.",
+  "cover": "img/a-distribuidora-cortou-minha-luz-quando-o-corte-e-proibido.webp",
+  "coverAlt": "Mulher na porta de casa à noite, com as luzes apagadas, lendo uma conta de energia à luz do celular ao lado do medidor com um lacre pendurado",
+  "reading": 3
+ },
+ {
+  "title": "Faltou energia e meus aparelhos queimaram. A distribuidora tem de pagar?",
+  "slug": "faltou-energia-e-meus-aparelhos-queimaram-a-distribuidora-tem-de-pagar",
+  "area": "contas",
+  "date": "2026-12-09",
+  "summary": "Geladeira, TV ou computador queimou depois de queda ou oscilação de energia? Veja o pedido de ressarcimento da Resolução ANEEL 1.000/2021, os prazos e o que informar.",
+  "cover": "img/faltou-energia-e-meus-aparelhos-queimaram-a-distribuidora-tem-de-pagar.webp",
+  "coverAlt": "Sala escura durante uma tempestade, com a televisão apagada, um filete de fumaça saindo de uma régua de tomadas no chão e a geladeira aberta e sem luz ao fundo",
+  "reading": 3
+ },
+ {
   "title": "Perdi um dia de trabalho, uma consulta ou uma cirurgia por causa do voo cancelado. Tenho direito a indenização?",
   "slug": "perdi-um-dia-de-trabalho-uma-consulta-ou-uma-cirurgia-por-causa-do-voo-cancelado-tenho-direito-a-indenizacao",
   "area": "passageiro",
