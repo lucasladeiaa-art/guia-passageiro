@@ -349,3 +349,8 @@ body .gp-bridge a { display: inline; padding: 0; color: #fff; font-weight: 600; 
 @media (max-width: 430px) {
   body.sala-passageiro .gp-header .gp-brand-text { flex: none; }
 }
+
+/* pilar (ADE-33) */
+.gp .pilar { max-width: 46rem; margin: 1.4rem auto; padding: 1rem 1.2rem; border-left: 3px solid var(--sky); border-radius: 0 12px 12px 0; background: var(--sky-soft); font-size: 1.1rem; line-height: 1.6; color: var(--ink); }
+.gp .pilar a { font-weight: 700; text-decoration: underline; }
+.gp article > .pilar { width: min(46rem, calc(100% - 2.4rem)); }
